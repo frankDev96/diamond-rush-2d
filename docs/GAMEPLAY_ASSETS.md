@@ -2,6 +2,12 @@
 
 Spec sheet for every sprite the Level 1 gameplay scene uses. Product rules live in [`GAME_PRD.md`](GAME_PRD.md); layout metrics live in the mobile-ui skill.
 
+## Current production note — 2026-10-30
+
+The tables below describe the existing asset contract and historical art choices; they do not certify complete gameplay. The new map workflow is proposed in [BLENDER_MAP_PLAN.md](BLENDER_MAP_PLAN.md) and [ASSET_PIPELINE.md](ASSET_PIPELINE.md). Preview new Blender art outside `Assets/` until its integration is approved. The existing direct renderer does not isolate objects or offer a preview-output option.
+
+The current brief calls for brown diggable dirt; the green grass-like sprite described below is a known discrepancy. Secret-chest extra-life rewards are a requirement, but current code awards fixed purple only. Calibration must prove square screen cells and tile framing: zero camera yaw alone does not remove 45° ground foreshortening. No new sprites or import settings were changed during this documentation update.
+
 ## Pipeline
 
 | Step | Rule |

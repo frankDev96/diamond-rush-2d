@@ -14,7 +14,7 @@ compatibility: >-
 
 Read [oblique-hybrid-view](../oblique-hybrid-view/SKILL.md). Full prompts are in [prompts.md](prompts.md). Render each piece with [oblique-game-assets](../oblique-game-assets/SKILL.md).
 
-A level is a square grid of these pieces plus the objects in `oblique-game-objects`. Blender renders the pieces. It does not write the game scene.
+A level is a square grid of these pieces plus the objects in `oblique-game-objects`. Blender may assemble an editable map preview from linked instances and renders the pieces separately. It does not write the game scene. Calibrate projected cell pitch and tile framing with `oblique-hybrid-view` before assembling the full map.
 
 ## Pieces
 
@@ -29,7 +29,7 @@ World 1 walls stay one cell tall. A tall arch billboard is the wrong sprite. The
 
 ## Diamond Rush levels
 
-World 1 teaching order in `docs/GAME_PRD.md` decides which pieces a stage may use. Levels 1–3 teach move, dig, reds, boulders, and snakes. Later bands add crushing, chests, purple gems, fire, spears, checkpoints, then the mallet.
+World 1 teaching order in `docs/GAME_PRD.md` decides which pieces a stage may use. The 2026-10-30 brief keeps Levels 1–3 safe for movement, digging and required reds, with boulders/snakes in Levels 4–6. Earlier documents differ; use the latest approved PRD instead of treating this summary as immutable. See `docs/OPEN_QUESTIONS.md` for unresolved pacing and reward timing.
 
 A reference map of skull chambers, a garden, a crypt, and a laboratory can guide Angkor stone, carved faces, arch lips, and a golden checkpoint at an entrance. It does not add a stage, a Unity Tilemap, water traversal, jars, or mummies. Layouts stay in the existing level scripts and `GridBoard`.
 

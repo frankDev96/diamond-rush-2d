@@ -18,7 +18,15 @@ compatibility: >-
 
 # Diamond Rush Blender sprites
 
-Unity plays the game. Blender only models, lights, and renders transparent PNG sprites. Keep the Unity project open in Unity. Keep `BlenderStudio/DiamondRush_Oblique.blend` open in Blender while iterating.
+Unity plays the game. Blender models, lights, assembles map previews, and renders modular PNG sprites. Inspect the existing source before editing. Do not launch Unity or trigger its automatic builders during a documentation-only task.
+
+## Map discovery and approval scope
+
+For map creation from the beginning, read [the staged map plan](../../../docs/BLENDER_MAP_PLAN.md), [the audit](../../../docs/PROJECT_AUDIT.md), and [the asset workflow](../../../docs/ASSET_PIPELINE.md). The 2026-10-30 inspection found only Camera, Key, and CellOrigin in the master, with no meshes. Reinspect before assuming that remains true.
+
+The user requested plan approval before game changes. Documentation and read-only inspection may proceed; implementation follows the scope subsequently approved. A Blender graybox approval does not also approve installing sprites or rebuilding Unity scenes. Keep drafts in a separate `.blend` and renders outside `Assets/`; preserve existing work.
+
+Build a floor/wall calibration sample, then a linked-instance map graybox and phone-scale crop. Review those before detailed kit production. The full-map render is for composition review; Unity still receives separate tiles and interactive objects. Follow the current PRD teaching order rather than mechanics inferred from reference images.
 
 Product and mechanics stay in `docs/GAME_PRD.md`. Filenames, pixel sizes, and pivots stay in `docs/GAMEPLAY_ASSETS.md`. Canvas and touch rules stay in the mobile-ui skill.
 
@@ -52,7 +60,7 @@ DiamondRush/
 └── Assets/Art/Gameplay/Angkor/            # rendered PNGs land here
 ```
 
-`BlenderStudio/` stays next to `Assets/`, `Packages/`, and `ProjectSettings`. Unity does not import `.blend` files from there. One Blender unit is one grid cell.
+`BlenderStudio/` stays next to `Assets/`, `Packages/`, and `ProjectSettings`. Unity does not import `.blend` files from there. One Unity unit is one logical grid cell. Blender preview spacing and ground footprints must be calibrated for the camera projection.
 
 ## Camera
 
@@ -67,7 +75,7 @@ Lock this once in `DiamondRush_Oblique.blend`. Re-run the setup script if the fi
 | Film | Transparent |
 | Output | PNG, RGBA, 8-bit |
 
-Z stays 0° so a cell stays a square in screen space. A 45° Z rotation would turn the grid into diamonds. The Unity gameplay camera is a separate orthographic follow camera in `GameplayCameraFit`. Do not copy the Blender camera into a scene YAML file.
+Z stays 0° to keep grid axes aligned. It does not guarantee square screen cells: at this tilt a 1×1 ground plane projects to about 1×0.707. Calibrate floor footprints/preview north-south spacing (√2 is a starting compensation) without stretching upright characters. At scale 2 and 128×128, one projected unit occupies about 64 pixels; seamless floors need tested framing/cropping. The Unity gameplay camera is a separate orthographic follow camera in `GameplayCameraFit`. Do not copy the Blender camera into a scene YAML file.
 
 ```bash
 /Applications/Blender.app/Contents/MacOS/Blender --background --factory-startup \
@@ -77,6 +85,8 @@ Z stays 0° so a cell stays a square in screen space. A 45° Z rotation would tu
 `blender` is not on PATH. The setup script keeps existing meshes when the `.blend` is already a real file, and it rewrites the camera, sun, cell-origin empty, and film settings.
 
 ## Render
+
+The command below **installs directly into Unity's asset folder**. Use it only within approved installation scope. It renders all visible scene objects and has no preview-output argument or automatic asset isolation. For draft previews, isolate the intended collection and render manually to `BlenderStudio/renders/` using Blender's output settings. Inspect framing and alpha before installation.
 
 Model at the `CellOrigin` empty (1×1×1 display cube, not rendered). Then:
 
@@ -119,7 +129,7 @@ Repeat with `--facing up` and `--facing side`. The script locks the 45° ortho c
 2. Unity import matches `GameplayArtImporter`: Sprite (Single), 128 pixels per unit, no mipmaps, bilinear, uncompressed, Full Rect mesh, alpha is transparency. Clamp wrap, except Repeat for tiled floors and fills. Centre pivot, or feet `(0.5, 0.04)` for the explorer.
 3. Sort with the `sortingOrder` values in `GridBoard` (floor 0, dirt 2, walls 3, player 10). Leave `ProjectSettings/GraphicsSettings.asset` transparency sort at its default.
 4. Wire the sprite through the existing builder. Bump `LayoutVersion`. Do not hand-edit `.unity` YAML.
-5. Read the PNG before reporting done. Corners are transparent. The subject sits in the cell the way the asset spec describes.
+5. Read the PNG before reporting done. Prop cutout corners are transparent; full-bleed tiling floors fill their footprint. The subject sits in the cell the way the asset spec describes.
 
 HUD buttons, joystick art, and vignettes stay on the GenerateImage path in `gameplay-pipeline.md`. Blender is for modeled world sprites.
 

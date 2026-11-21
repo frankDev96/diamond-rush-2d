@@ -25,7 +25,9 @@ Every mesh, sprite, and level piece uses this view and no other. Grid math stays
 | Orthographic scale | 2.0 for one cell |
 | Film | Transparent PNG |
 
-Z stays 0°. One world unit is one grid cell. North is up the screen. The camera looks from the south.
+Z stays 0°. One Unity world unit is one logical grid cell. North is up the screen. The camera looks from the south.
+
+Zero yaw keeps grid axes aligned; it does not eliminate foreshortening. At this camera angle a physical 1×1 XY floor projects to about 1×0.707. Calibrate square screen cells with tested floor footprints and preview instance spacing (north/south pitch √2 per logical cell is a starting point). Preserve upright character proportions and Unity's square XY coordinates. Check a 3×3 rendered sample before making a full kit. At scale 2 in a 128×128 frame, one projected unit is about 64 pixels; tile fill needs explicit framing/cropping.
 
 ## What the frame must show
 
@@ -37,8 +39,8 @@ Z stays 0°. One world unit is one grid cell. North is up the screen. The camera
 
 - Isometric diamond grid (yaw 45°, or elevation about 54.7°).
 - Perspective camera.
-- Side view or a straight-on front (pitch 0°).
-- Pure top-down (pitch 90°) that hides the front face.
+- Side view or straight-on front that hides the floor.
+- Pure top-down that hides the front face. Blender camera Euler X is measured from its downward-facing orientation: X=0° with Y=Z=0° looks down local −Z; X=90° looks horizontally. Do not confuse Euler X with an elevation angle above the ground.
 
 ## Depth
 
