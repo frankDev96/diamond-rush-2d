@@ -3706,7 +3706,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GridBoard
   cellSize: 1
-  doorWidthCells: 2.1
+  doorWidthCells: 2.7
   gemSize: 0.7
   backdropMargin: 18
   floorSprite: {fileID: 21300000, guid: 47b81c952b8ca4daaaf6de7af4d7044e, type: 3}
@@ -3730,6 +3730,7 @@ MonoBehaviour:
   checkpointSprite: {fileID: 21300000, guid: 0c9ded75356ea4119a3380c2e0cb574c, type: 3}
   doorClosedSprite: {fileID: 21300000, guid: b427bc5f01dcc4ab9b3146d8478922a3, type: 3}
   doorOpenSprite: {fileID: 21300000, guid: eee403cfcccdc45dc93926f57d355438, type: 3}
+  doorSlotHeightNormalized: 0.4
   tilesRoot: {fileID: 692398269}
   entitiesRoot: {fileID: 1063522148}
 --- !u!4 &551400245
@@ -5620,7 +5621,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 10
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: 9aaac8c7e6f294edbbf83ceb359c8b5e, type: 3}
+  m_Sprite: {fileID: 21300000, guid: e8a5b22b4f4de45e09f0737143024b6f, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -16008,6 +16009,7 @@ MonoBehaviour:
   visual: {fileID: 809803593}
   spriteRenderer: {fileID: 809803595}
   animator: {fileID: 809803594}
+  illustratedIdleSprite: {fileID: 21300000, guid: e8a5b22b4f4de45e09f0737143024b6f, type: 3}
   downSprite: {fileID: 21300000, guid: 419321d21f8274c4a90888cee1dfda31, type: 3}
   upSprite: {fileID: 21300000, guid: e2ae7f1e5519c49b9a0586e45dcaf946, type: 3}
   sideSprite: {fileID: 21300000, guid: a90d0e121bc8c41698d9227c02040e77, type: 3}

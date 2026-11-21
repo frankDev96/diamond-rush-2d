@@ -1,0 +1,77 @@
+[
+  {
+    "file": "floor_128.png",
+    "pixels": [
+      128,
+      128
+    ],
+    "source_collection": "KIT / floor 00",
+    "ortho_scale": 1.0,
+    "camera_target": [
+      0,
+      0,
+      0.02
+    ],
+    "status": "size/readability proof only; shipping framing and pivot not yet approved"
+  },
+  {
+    "file": "wall_128.png",
+    "pixels": [
+      128,
+      128
+    ],
+    "source_collection": "KIT / masonry cap 01",
+    "ortho_scale": 1.55,
+    "camera_target": [
+      0,
+      0,
+      0.3
+    ],
+    "status": "size/readability proof only; shipping framing and pivot not yet approved"
+  },
+  {
+    "file": "dirt_128.png",
+    "pixels": [
+      128,
+      128
+    ],
+    "source_collection": "KIT / soft earth 00",
+    "ortho_scale": 1.2,
+    "camera_target": [
+      0,
+      0,
+      0.1
+    ],
+    "status": "size/readability proof only; shipping framing and pivot not yet approved"
+  },
+  {
+    "file": "red_diamond_128.png",
+    "pixels": [
+      128,
+      128
+    ],
+    "source_collection": "KIT / ruby pickup",
+    "ortho_scale": 1.2,
+    "camera_target": [
+      0,
+      0,
+      0.4
+    ],
+    "status": "size/readability proof only; shipping framing and pivot not yet approved"
+  },
+  {
+    "file": "explorer_160x256.png",
+    "pixels": [
+      160,
+      256
+    ],
+    "source_collection": "KIT / painted explorer idle",
+    "ortho_scale": 1.45,
+    "camera_target": [
+      0,
+      0.43,
+      0.43
+    ],
+    "status": "size/readability proof only; shipping framing and pivot not yet approved"
+  }
+]

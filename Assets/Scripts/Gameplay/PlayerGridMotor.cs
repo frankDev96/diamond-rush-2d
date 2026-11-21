@@ -13,6 +13,8 @@ public class PlayerGridMotor : MonoBehaviour
     [SerializeField] Animator animator;
 
     [Header("Sprites")]
+    [Tooltip("Optional illustrated prototype skin. Uses the existing procedural motion until directional walk sheets are authored.")]
+    [SerializeField] Sprite illustratedIdleSprite;
     [SerializeField] Sprite downSprite;
     [SerializeField] Sprite upSprite;
     [SerializeField] Sprite sideSprite;
@@ -609,6 +611,8 @@ public class PlayerGridMotor : MonoBehaviour
 
     bool HasWalkFrames(Vector2Int direction)
     {
+        if (illustratedIdleSprite != null)
+            return false;
         var frames = FramesFor(direction);
         return frames != null && frames.Length >= 4;
     }
@@ -833,6 +837,12 @@ public class PlayerGridMotor : MonoBehaviour
 
         // Left uses the right-facing side sheet mirrored.
         spriteRenderer.flipX = facing == Vector2Int.left;
+
+        if (illustratedIdleSprite != null)
+        {
+            spriteRenderer.sprite = illustratedIdleSprite;
+            return;
+        }
 
         var frames = FramesFor(facing);
         Sprite sprite;

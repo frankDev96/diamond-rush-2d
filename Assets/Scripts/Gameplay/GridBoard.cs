@@ -22,7 +22,8 @@ public enum GridCell
 public class GridBoard : MonoBehaviour
 {
     const int BackdropOrder = -50;
-    const int ExteriorBushOrder = 5;
+    // Border vegetation must stay behind the carved gateway and its sockets.
+    const int ExteriorBushOrder = 3;
     const int FloorOrder = 0;
     const int ShadowOrder = 1;
     const int DirtOrder = 2;
@@ -59,6 +60,7 @@ public class GridBoard : MonoBehaviour
     [SerializeField] Sprite checkpointSprite;
     [SerializeField] Sprite doorClosedSprite;
     [SerializeField] Sprite doorOpenSprite;
+    [SerializeField, Range(0f, 1f)] float doorSlotHeightNormalized = 0.66f;
     [SerializeField] Transform tilesRoot;
     [SerializeField] Transform entitiesRoot;
 
@@ -288,7 +290,7 @@ public class GridBoard : MonoBehaviour
 
         if (cell == GridCell.Dirt)
         {
-            // Soft-clear tile: full-cell jungle grass (still GridCell.Dirt for dig rules).
+            // Diggable brown earth uses a stable tile footprint.
             var dirt = SpawnGrass(dirtSprite, position, hash);
             if (dirt != null)
                 dirtViews[new Vector2Int(x, y)] = dirt;
@@ -433,12 +435,11 @@ public class GridBoard : MonoBehaviour
         go.transform.position = position;
         var fill = go.AddComponent<SpriteRenderer>();
         fill.sprite = jungleFillSprite;
-        fill.drawMode = SpriteDrawMode.Tiled;
-        fill.tileMode = SpriteTileMode.Continuous;
-        fill.size = new Vector2(cellSize, cellSize);
+        // Use the complete periodic texture in every cell; Tiled at a one-unit
+        // size cropped the two-unit sprite and exposed repeating hard edges.
+        GameplaySprites.FitCell(go.transform, jungleFillSprite, cellSize * 1.01f);
         fill.sortingOrder = WallOrder - 1;
         fill.color = new Color(0.85f, 0.92f, 0.82f);
-        fill.flipX = (Hash(x, y) & 8) == 8;
     }
 
     void SpawnSideShadow(int x, int y, int side)
@@ -473,16 +474,14 @@ public class GridBoard : MonoBehaviour
         if (sprite == null)
             return null;
 
-        var go = new GameObject("Grass");
+        var go = new GameObject("SoftDirt");
         go.transform.SetParent(tilesRoot, false);
         go.transform.position = position;
         var renderer = go.AddComponent<SpriteRenderer>();
         renderer.sprite = sprite;
         renderer.sortingOrder = DirtOrder;
         renderer.flipX = (hash & 4) == 4;
-        // Leave a little floor peek so the clump reads as grass sitting on the tile.
-        GameplaySprites.FitCell(go.transform, sprite, cellSize * 0.94f);
-        go.AddComponent<BushSway>();
+        GameplaySprites.FitCell(go.transform, sprite, cellSize);
         return renderer;
     }
 
@@ -540,7 +539,7 @@ public class GridBoard : MonoBehaviour
         doorView.sprite = doorClosedSprite;
         doorView.sortingOrder = DoorOrder;
 
-        var slotY = bottom + doorHeight * 0.66f;
+        var slotY = bottom + doorHeight * doorSlotHeightNormalized;
         var spacing = doorWidth * 0.2f;
         for (var i = 0; i < requiredReds; i++)
         {

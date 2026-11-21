@@ -1,0 +1,708 @@
+Unity Editor version:    6000.6.6f1 (d20c9ac777da)
+Branch:                  6000.6/staging
+Build type:              Release
+Batch mode:              YES
+macOS version:           Version 27.0.1 (Build 26A434)
+Darwin version:          27.0.0
+Architecture:            arm64
+Running under Rosetta:   NO
+Available memory:        16384 MB
+Date:                    2026-10-30T17:00:58Z
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 42667)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 42669)
+VBCSCompiler prewarm took 3.74 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-franklinsamuvel" at "2026-10-30T17:00:58.180634Z"
+Launching external process: /Applications/Unity/Hub/Editor/6000.6.6f1/Unity.app/Contents/Helpers/PackageManager/Server/UnityPackageManager
+
+COMMAND LINE ARGUMENTS:
+/Applications/Unity/Hub/Editor/6000.6.6f1/Unity.app/Contents/MacOS/Unity
+-batchmode
+-projectPath
+/private/tmp/DiamondRush-AngkorR02-ul_v91m0
+-executeMethod
+AngkorArtVerification.Run
+-logFile
+/private/tmp/angkor-unity-verification-final.log
+Successfully changed project path to: /private/tmp/DiamondRush-AngkorR02-ul_v91m0
+/private/tmp/DiamondRush-AngkorR02-ul_v91m0
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Logging is directed to a specific file, skipping project log.
+Player connection [8163770240]  Target information:
+
+Player connection [8163770240]  * "[IP] 192.168.1.6 [Port] 55505 [Flags] 2 [Guid] 2699093128 [EditorId] 2699093128 [Version] 1048832 [Id] OSXEditor(0,Franklins-MacBook-Pro.local) [Debug] 1 [PackageName] OSXEditor [ProjectName] Editor" 
+
+Player connection [8163770240] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [8163770240] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: 76090810c41f4b4e78889708d18b5f53
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052672
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: false
+[Package Manager] Connected to IPC stream "Upm-42664" after 0.3 seconds.
+[Licensing::Module] Licensing is not yet initialized.
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.3+d7ffd15
+  Session Id:              4321a31b372044048efdb0613475324e
+  Correlation Id:          85ae99d548deed0c19018be091aa77fb
+  External correlation Id: 2509461741597346607
+  Machine Id:              OupSKvaq1c38ARz71sjNHr2oT3k=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-franklinsamuvel" (connect: 0.00s, validation: 0.00s, handshake: 0.49s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-franklinsamuvel-notifications" at "2026-10-30T17:00:58.672777Z"
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 13469824058352-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 0.50s
+[Licensing::Module] Licensing is initialized (took 0.04s).
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+Launching Unity Data Store - /Applications/Unity/Hub/Editor/6000.6.6f1/Unity.app/Contents/Helpers/Unity.DataStore 
+Unity Data Store artifact dir = Library/DataStore, working dir = /private/tmp/DiamondRush-AngkorR02-ul_v91m0Active build profile path: `Assets/Settings/Build Profiles/Android™.asset`
+Unity Data Store running and initialised
+Got setting from build profile YAML, name `m_BuildSubtarget`, value `0`
+[Licensing::Client] Successfully resolved entitlement details
+Got setting from build profile YAML, name `m_BuildTarget`, value `13`
+Got setting from build profile YAML, name `m_Subtarget`, value `0`
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.6.6f1 (d20c9ac777da)
+[EntityIdStore] init: VM path (explicit commit), pageSize=16384, blockCount=262144, entitiesPerBlock=1024, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path /Applications/Unity/Hub/Editor/6000.6.6f1/Unity.app/Contents/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+ preferred device: Apple M1 Pro (high power)
+Metal devices available: 1
+0: Apple M1 Pro (high power)
+Using device Apple M1 Pro (high power)
+Initializing Metal device caps: Apple M1 Pro
+Mac GPU Family: 2
+Apple GPU Family: 7
+MSL Version: 3.0
+Has Float MSAA: 1
+Has Float Filtering: 1
+ReadWrite Texture Tier: 2
+Got setting from build profile YAML, name `m_BuildSubtarget`, value `0`
+Got setting from build profile YAML, name `m_BuildSubtarget`, value `0`
+Got setting from build profile YAML, name `m_BuildSubtarget`, value `0`
+Initialize mono
+Mono path[0] = '/Applications/Unity/Hub/Editor/6000.6.6f1/Unity.app/Contents/Resources/Scripting/Managed'
+Mono path[1] = '/Applications/Unity/Hub/Editor/6000.6.6f1/Unity.app/Contents/Resources/Scripting/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = '/Applications/Unity/Hub/Editor/6000.6.6f1/Unity.app/Contents/Resources/Scripting/MonoBleedingEdge/lib/mono/unityjit-macos'
+Mono config path = '/Applications/Unity/Hub/Editor/6000.6.6f1/Unity.app/Contents/Resources/Scripting/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56664
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Got setting from build profile YAML, name `m_BuildSubtarget`, value `0`
+Got setting from build profile YAML, name `m_BuildSubtarget`, value `0`
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: /Applications/Unity/Hub/Editor/6000.6.6f1/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: /Applications/Unity/Hub/Editor/6000.6.6f1/PlaybackEngines/MacStandaloneSupport/UnityEditor.OSXStandalone.Extensions.dll
+Register platform support module: /Applications/Unity/Hub/Editor/6000.6.6f1/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Registered in 0.001551 seconds.
+Got setting from build profile YAML, name `m_BuildSubtarget`, value `0`
+Got setting from build profile YAML, name `m_BuildSubtarget`, value `0`
+Got setting from build profile YAML, name `m_BuildSubtarget`, value `0`
+Got setting from build profile YAML, name `m_BuildSubtarget`, value `0`
+Got setting from build profile YAML, name `m_BuildSubtarget`, value `0`
+Got setting from build profile YAML, name `m_BuildSubtarget`, value `0`
+Native extension for Android target not found
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.914 seconds
+Domain Reload Profiling: 1350ms
+	BeginReloadAssembly (113ms)
+		CreateAndSetChildDomain (20ms)
+	RebuildCommonClasses (4ms)
+	RebuildNativeTypeToScriptingClass (15ms)
+	initialDomainReloadingComplete (40ms)
+	LoadAllAssembliesAndSetupDomain (263ms)
+		LoadAssemblies (94ms)
+		TypeCache.Refresh (186ms)
+			TypeCache.ScanAssembly (168ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (915ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (5ms)
+			BeforeProcessingInitializeOnLoad (74ms)
+			ProcessInitializeOnLoadAttributes (62ms)
+			ProcessInitializeOnLoadMethodAttributes (634ms)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 65 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.ai.assistant@2.20.0-pre.2 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.ai.assistant@1b11b9bfd84a)
+    com.unity.ai.inference@2.6.1 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.ai.inference@9a123aee5df7)
+    com.unity.collab-proxy@2.13.6 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.collab-proxy@4628d2ba6ea4)
+    com.unity.ide.rider@3.0.40 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.ide.rider@e4950c6d131b)
+    com.unity.ide.visualstudio@2.0.28 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.ide.visualstudio@b5edea5f33f4)
+    com.unity.inputsystem@1.20.0 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.inputsystem@7a4e1a2a8194)
+    com.unity.pipeline@0.8.0-exp.1 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.pipeline@62c08c808737)
+    com.unity.services.cloud-build@2.1.0 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.services.cloud-build@f8c8d2d5d060)
+    com.unity.services.core@1.18.0 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.services.core@3464cb68d709)
+    com.unity.nuget.newtonsoft-json@3.2.2 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.nuget.newtonsoft-json@4dfd81071c64)
+    com.unity.nuget.mono-cecil@1.11.6 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.nuget.mono-cecil@ecb9724e46ff)
+    com.unity.dt.app-ui@2.2.4 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.dt.app-ui@8606a9847e5b)
+    com.unity.searcher@4.9.5 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.searcher@a463122f2c00)
+    com.unity.profiling.core@1.0.3 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.profiling.core@8a49f7027d06)
+  Built-in packages:
+    com.unity.render-pipelines.universal@17.6.0 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.render-pipelines.universal@9b1eb8be54e0)
+    com.unity.ugui@2.6.0 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.ugui@0b1771797efc)
+    com.unity.modules.accessibility@1.0.0 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.modules.jsonserialize)
+    com.unity.modules.particlesystem@1.0.0 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.modules.physics2d)
+    com.unity.modules.physicscore2d@1.0.0 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.modules.physicscore2d)
+    com.unity.modules.screencapture@1.0.0 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.modules.screencapture)
+    com.unity.modules.terrain@1.0.0 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.modules.terrainphysics)
+    com.unity.modules.tetgen@1.0.0 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.modules.tetgen)
+    com.unity.modules.tilemap@1.0.0 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.modules.tilemap)
+    com.unity.modules.timelinefoundation@1.0.0 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.modules.timelinefoundation)
+    com.unity.modules.ui@1.0.0 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.modules.video)
+    com.unity.modules.wind@1.0.0 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.modules.hierarchycore)
+    com.unity.render-pipelines.core@17.6.0 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.render-pipelines.core@e18bd88df4e3)
+    com.unity.shadergraph@17.6.0 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.shadergraph@0de771837e0e)
+    com.unity.render-pipelines.universal-config@17.6.0 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.render-pipelines.universal-config@561422b74439)
+    com.unity.test-framework@1.8.0 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.test-framework@80f691d4262b)
+    com.unity.ext.nunit@2.1.0 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.ext.nunit@0198eae3b53e)
+    com.unity.burst@2.0.0 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.burst@626e66ab421b)
+    com.unity.collections@6.6.0 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.collections@10fff0607388)
+    com.unity.2d.sprite@1.0.0 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.2d.sprite@752945c75a6f)
+    com.unity.mathematics@1.4.0 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.mathematics@8306a64d0cd6)
+    com.unity.graph-authoring@1.0.0 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.graph-authoring@cfd2588851ee)
+    com.unity.test-framework.performance@6.6.0 (location: /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Library/PackageCache/com.unity.test-framework.performance@54c5bd86aedb)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.01 seconds
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+Starting: /Applications/Unity/Hub/Editor/6000.6.6f1/Unity.app/Contents/Resources/BuildPipeline/bee_backend --ipc --defer-dag-verification --dagfile="Library/Bee/1300b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: /private/tmp/DiamondRush-AngkorR02-ul_v91m0
+DisplayProgressbar: Compiling Scripts
+warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Assembly system.runtime.interopservices.windowsruntime has duplicate hint path. Ignoring "/Applications/Unity/Hub/Editor/6000.6.6f1/Unity.app/Contents/Resources/Scripting/NetStandard/Extensions/2.0.0/System.Runtime.InteropServices.WindowsRuntime.dll" in favor of "/Applications/Unity/Hub/Editor/6000.6.6f1/Unity.app/Contents/Resources/Scripting/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Runtime.InteropServices.WindowsRuntime.dll"
+warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Assembly system.componentmodel.composition has duplicate hint path. Ignoring "/Applications/Unity/Hub/Editor/6000.6.6f1/Unity.app/Contents/Resources/Scripting/NetStandard/compat/2.1.0/shims/netfx/System.ComponentModel.Composition.dll" in favor of "/Applications/Unity/Hub/Editor/6000.6.6f1/Unity.app/Contents/Resources/Scripting/UnityReferenceAssemblies/unity-4.8-api/System.ComponentModel.Composition.dll"
+ExitCode: 0 Duration: 1s260ms
+[1131/1559  0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[1551/1559  0s] Csc Library/Bee/artifacts/1300b0aE.dag/Assembly-CSharp.dll (+2 others)
+Assets/Scripts/Gameplay/PlayerGridMotor.cs(70,10): warning CS0414: The field 'PlayerGridMotor.chainingSteps' is assigned but its value is never used
+[1553/1559  0s] ILPostProcess Library/Bee/artifacts/1300b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1300b0aE.dag/Assembly-CSharp-Editor.dll, with 156 defines and 403 references
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, Unity.Pipeline.CodeGen.CodeReloadInPlaceILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+1 processor(s) skipped this assembly
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+running Unity.Pipeline.CodeGen.CodeReloadInPlaceILPostProcessor
+[1554/1559  0s] ILPostProcess Library/Bee/artifacts/1300b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1300b0aE.dag/Assembly-CSharp.dll, with 158 defines and 378 references
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, Unity.Pipeline.CodeGen.CodeReloadInPlaceILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+1 processor(s) skipped this assembly
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+running Unity.Pipeline.CodeGen.CodeReloadInPlaceILPostProcessor
+[1557/1559  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+[1558/1559  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+*** Tundra build success (1.24 seconds), 6 items updated, 1559 evaluated
+Assets/Scripts/Gameplay/PlayerGridMotor.cs(70,10): warning CS0414: The field 'PlayerGridMotor.chainingSteps' is assigned but its value is never used
+AssetDatabase: script compilation time: 1.968041s
+Total cache size 266783941
+Total cache size after purge 266783941, took 00:00:00.1877816
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory is not a mono symbol file
+Symbol file LoadedFromMemory is not a mono symbol file
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 4.20 ms, found 4 plugins.
+Native extension for Android target not found
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+Start HTTP server: port:7801
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.422 seconds
+Domain Reload Profiling: 2445ms
+	BeginReloadAssembly (170ms)
+		DisableScriptedObjects (44ms)
+		CreateAndSetChildDomain (30ms)
+	RebuildCommonClasses (7ms)
+	RebuildNativeTypeToScriptingClass (14ms)
+	initialDomainReloadingComplete (66ms)
+	LoadAllAssembliesAndSetupDomain (765ms)
+		LoadAssemblies (293ms)
+		TypeCache.Refresh (318ms)
+			TypeCache.ScanAssembly (291ms)
+		AnalyzeDomain (58ms)
+			BuildScriptInfoCaches (54ms)
+	FinalizeReload (1423ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			BeforeProcessingInitializeOnLoad (107ms)
+			ProcessInitializeOnLoadAttributes (849ms)
+			ProcessInitializeOnLoadMethodAttributes (161ms)
+		AwakeInstancesAfterBackupRestoration (13ms)
+Starting new worker id: 0 with log in /private/tmp/DiamondRush-AngkorR02-ul_v91m0/Logs/AssetImportWorkerHW0.log
+Importing 'GUID: b64825ce62d274733a6f4d280c718aff - Path: Assets/Scenes/GameplayLevel1.unity' with importer (DefaultImporter)
+Imported 'GUID: b64825ce62d274733a6f4d280c718aff' -> (Import Result ID: '658e2421fc39c5c47e36b46b591aecee') in 0.009 seconds [static dependencies only]. Details - ImportResultOutputID=b04494e710c8312b6be8f42d26e2ab51 DependenciesID=1f8410934b91642a1a3536533750a08d StaticDependenciesID=570c08f0a76d5e5f79a0b82bee805689 
+Importing 'GUID: d8a30765d3914454b4bb977351764276 - Path: Assets/Scenes/GameplayLevel2.unity' with importer (DefaultImporter)
+Imported 'GUID: d8a30765d3914454b4bb977351764276' -> (Import Result ID: '78af5ca49924588de0e210e53c2d7757') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=ab1815235c555155584cf52822ca4b0c DependenciesID=b956a3e78d75cb6c4715926edd467d5a StaticDependenciesID=0b30524370e3a4d245622a34330c7b08 
+Importing 'GUID: 90c464fa76e214068ae78aee5091f9a7 - Path: Assets/Art/Gameplay/Angkor/floor_cracked.png' with importer (TextureImporter)
+Imported 'GUID: 90c464fa76e214068ae78aee5091f9a7' -> (Import Result ID: '5fe23779ef9959af85992b10ef898fe3') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d4ebef884e65c1fb88af213657135814 DependenciesID=6c0538e93d2ce6e848072254cc5bf3cf StaticDependenciesID=e9d02abdb4aba69a3dabd2e773df13ad 
+Importing 'GUID: 9283915012526476aa0a560ebf11767a - Path: Assets/Art/Gameplay/Angkor/floor_stone_alt.png' with importer (TextureImporter)
+Imported 'GUID: 9283915012526476aa0a560ebf11767a' -> (Import Result ID: '455824fb442f9ac0d7bab7b3599de0dc') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=84f66254fc86bb06170caed510a2032b DependenciesID=b99bea44dcf0f84bd5e73a83568639ca StaticDependenciesID=9a34cbb2a676ad26a71f757a32856932 
+Importing 'GUID: 145f9b4b6ece44e33a318a5f9e32fcba - Path: Assets/Art/Gameplay/Angkor/jungle_fill.png' with importer (TextureImporter)
+Imported 'GUID: 145f9b4b6ece44e33a318a5f9e32fcba' -> (Import Result ID: '44d60debe2be64c119e6e5074d6b532d') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=788e56a2f08d8c4d72e8a4574348a8af DependenciesID=c8342e7f1b71d3a8f72c671a824c35b6 StaticDependenciesID=877636792c8fba7d2223b52e90423118 
+Importing 'GUID: b427bc5f01dcc4ab9b3146d8478922a3 - Path: Assets/Art/Gameplay/Angkor/exit_door_closed.png' with importer (TextureImporter)
+Imported 'GUID: b427bc5f01dcc4ab9b3146d8478922a3' -> (Import Result ID: 'bd3d379549528e588c45d4afa7aa9f34') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ec5472d8a628e37289093a7942301869 DependenciesID=99aac86210ebe610f873ef039a11cd83 StaticDependenciesID=f048f45b46137766a8ca1ba0f567e37f 
+Importing 'GUID: c6398a7ed290a4162a04391136299e1a - Path: Assets/Art/Gameplay/Angkor/floor_moss.png' with importer (TextureImporter)
+Imported 'GUID: c6398a7ed290a4162a04391136299e1a' -> (Import Result ID: 'fec0d856e5b9c0b408a76398bfca850f') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ee434a1fe3c5e0ad657e850427c7137e DependenciesID=19052ebbb1ac9e5d2471cf4f3997e3ae StaticDependenciesID=b6f66fd657b882e5dbb75b9ddd563803 
+Importing 'GUID: d6188c7b8bff54a6a805b3876f190f97 - Path: Assets/Art/Gameplay/Angkor/dirt_soft.png' with importer (TextureImporter)
+Imported 'GUID: d6188c7b8bff54a6a805b3876f190f97' -> (Import Result ID: '5360ff6ad55a4b9325e44a7cf9fd53f6') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d875e8c54c89b4881b1c91ba861f8e92 DependenciesID=278327f7824acb8917b5f814edfc7ee7 StaticDependenciesID=7b7400af2093e812c5ce2b03997f1cb5 
+Importing 'GUID: 47b81c952b8ca4daaaf6de7af4d7044e - Path: Assets/Art/Gameplay/Angkor/floor_stone.png' with importer (TextureImporter)
+Imported 'GUID: 47b81c952b8ca4daaaf6de7af4d7044e' -> (Import Result ID: 'a57741a41355e88621c03c2fa95a35dd') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=819c9fa8d29e81a99f75670a17a02ae9 DependenciesID=822c515befaa472b3f0956a53dfdd825 StaticDependenciesID=09bd8c8c38bd0d39b8a25fcddaeeb9bd 
+Importing 'GUID: a76b9321752c74388aa5523d1f870b00 - Path: Assets/Art/Gameplay/Angkor/red_diamond.png' with importer (TextureImporter)
+Imported 'GUID: a76b9321752c74388aa5523d1f870b00' -> (Import Result ID: '269aa0fd87666ff0510559ec33a8b74c') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ec06a016bb4ec594c8cdbb851f2b4c6 DependenciesID=6a81bedb9afbaffb0a33c11ba1de19ab StaticDependenciesID=f2a2ba274f3603ae6af8b2a6789afb3b 
+Importing 'GUID: d73b5c1fcd30741159264c724c7bee3f - Path: Assets/Art/Gameplay/Angkor/bush_edge.png' with importer (TextureImporter)
+Imported 'GUID: d73b5c1fcd30741159264c724c7bee3f' -> (Import Result ID: '419873ff36777cdf00c6fcc2cb93bac2') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f6345d182e3a281d18a1d6529daacfe3 DependenciesID=78d641299b1cd797e1357f110f1192b2 StaticDependenciesID=098b3b64cd0e795bbe486243aea36762 
+Importing 'GUID: 883315a832d0c4e35a97684f1e27b6bb - Path: Assets/Art/Gameplay/Angkor/wall_block.png' with importer (TextureImporter)
+Imported 'GUID: 883315a832d0c4e35a97684f1e27b6bb' -> (Import Result ID: '08a124310dbfb89fcfba35f405ae66db') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=aa0207bc77a9897339bfef7be5f7ff56 DependenciesID=8d9cc710d703ff8c0ad1e219fa71564e StaticDependenciesID=82a8db0ce3c5e686db68b915006f8c2d 
+Importing 'GUID: e8a5b22b4f4de45e09f0737143024b6f - Path: Assets/Art/Gameplay/Angkor/explorer_illustrated_idle.png' with importer (TextureImporter)
+Imported 'GUID: e8a5b22b4f4de45e09f0737143024b6f' -> (Import Result ID: 'bba8b68052444f181f334a7a7fe23e1b') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9668e85ecc90362c808bf1be1476eaf9 DependenciesID=b9acfda227669b2c3da53d8e53933f19 StaticDependenciesID=5164c9f3f7d93832eeca790f6e2ebb56 
+Importing 'GUID: 2923f20610bce42b59c6b8715595e7a2 - Path: Assets/Art/Gameplay/Angkor/wall_top.png' with importer (TextureImporter)
+Imported 'GUID: 2923f20610bce42b59c6b8715595e7a2' -> (Import Result ID: 'fbc87777a890637e1987ca80b08c3a3a') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=09fe7cd5162857422048be6198b977f0 DependenciesID=89acc1461e7b2b737b12dc4c522fe86f StaticDependenciesID=21c2577ed1dbac671e4e5d06a2631275 
+Importing 'GUID: 7bebf8047556c4d26a6922ecad63f0f2 - Path: Assets/Art/Gameplay/Angkor/torch_wall.png' with importer (TextureImporter)
+Imported 'GUID: 7bebf8047556c4d26a6922ecad63f0f2' -> (Import Result ID: 'f018c03178583b71b8f62042a730669d') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=186446119a85c3fd59b8bb25c86cb1ad DependenciesID=58410780850666a362f13902ef8ae4ae StaticDependenciesID=3c69ddc4bba4393d9b6b1b4c09138538 
+Importing 'GUID: 0c9ded75356ea4119a3380c2e0cb574c - Path: Assets/Art/Gameplay/Angkor/checkpoint_pad.png' with importer (TextureImporter)
+Imported 'GUID: 0c9ded75356ea4119a3380c2e0cb574c' -> (Import Result ID: '3da0f92199379891f2f140544e39de29') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ff15bf0c0df9df65f3b4933ea1443630 DependenciesID=daf8f5a2877ffb097ec587dca435e0bd StaticDependenciesID=233ae1300e584c1263244b8453160949 
+Importing 'GUID: eee403cfcccdc45dc93926f57d355438 - Path: Assets/Art/Gameplay/Angkor/exit_door_open.png' with importer (TextureImporter)
+Imported 'GUID: eee403cfcccdc45dc93926f57d355438' -> (Import Result ID: 'c1fe69528c8d6ae92edd648500a35c60') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=727c0ad5303c847e147af2574d5ce5c5 DependenciesID=4fa8f54595638aa20230dfce9f7cc668 StaticDependenciesID=a9c5d79d3aa46a60abcb0cae06f3d05b 
+Launching external process: /Applications/Unity/Hub/Editor/6000.6.6f1/Unity.app/Contents/Helpers/UnityShaderCompiler
+Refreshing native plugins compatible for Editor in 2.07 ms, found 4 plugins.
+Preloading 2 native plugins for Editor in 5.64 ms.
+
+Asset Pipeline Refresh (id=61d912ebfc2b34b8c956280b00fe36e6): Total: 6.204 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=17 (actual=17, local cache=0, cache server=0)
+		Asset DB Process Time: managed=5 ms, native=2573 ms
+		Asset DB Callback time: managed=423 ms, native=98 ms
+		Scripting: domain reloads=1, domain reload time=1066 ms, compile time=1969 ms, other=67 ms
+		Project Asset Count: scripts=2076, non-scripts=5351
+		Asset File Changes: new=0, changed=18, moved=0, deleted=0
+		Scan Filter Count: 1
+	InvokeCustomDependenciesCallbacks: 0.169ms
+	InvokePackagesCallback: 11.673ms
+	ApplyChangesToAssetFolders: 0.341ms
+	Scan: 605.995ms
+	Collect global state as custom dependencies: 14.200ms
+	OnSourceAssetsModified: 0.464ms
+	CategorizeScriptCompilationAssets: 57.818ms
+	ProcessAssetsWithTransientArtifactChanges: 65.159ms
+	CategorizeAssets: 114.633ms
+	CompileScripts: 1969.372ms
+	ImportOutOfDateAssets: 1528.514ms (1433.334ms without children)
+		ImportManagerImport: 87.607ms (1.726ms without children)
+			UpdateCategorizedAssets: 0.172ms
+		ReloadNativeAssets: 0.057ms
+		UnloadImportedAssets: 4.031ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.207ms
+		ImportSchedulerStart: 2.265ms
+	PostProcessAllAssets: 499.553ms
+		VCAutoAddAssetPostprocess 75.844ms
+		XRBuildSystem.XRAssetImported 0.248ms
+		PostProcessCallbackCreateDeferredMaterials 0.078ms
+		MonoPostProcessAllAssets: 422.316ms
+			AssetPostprocessor.OnPostprocessAllAssets 187.769ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 17.505ms
+			AssetReferenceReimportMonitor.OnPostprocessAllAssets 16.922ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 13.416ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 12.934ms
+			SyncVS.PostprocessSyncProject 7.465ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 4.943ms
+			GraphRefreshPostprocessor.OnPostprocessAllAssets 1.820ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 1.750ms
+			AssetChangedListener.OnPostprocessAllAssets 1.655ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 1.642ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 1.280ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 0.974ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 0.932ms
+			AssetChangeDetector.OnPostprocessAllAssets 0.677ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 0.675ms
+			MaterialPostprocessor.OnPostprocessAllAssets 0.651ms
+			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 0.494ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.473ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.426ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.399ms
+			PostProcessor.OnPostprocessAllAssets 0.391ms
+			SkillsProjectAssetPostprocessor.OnPostprocessAllAssets 0.388ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.335ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.282ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.241ms
+			ModelAssetProcessor.OnPostprocessAllAssets 0.230ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.222ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.208ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.208ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.196ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.185ms
+			AssetEvents.OnPostprocessAllAssets 0.172ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.136ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.119ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.094ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.083ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.078ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.073ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.053ms
+	PostAssetChangesProfiler: 11.585ms
+	UnloadStreamsBegin: 4.227ms
+	PersistCurrentRevisions: 0.786ms
+	GenerateScriptTypeHashes: 1.588ms
+	GenerateScriptTypeSerializationHashes: 2.783ms
+	Untracked: 1317.565ms
+
+Application.AssetDatabase Initial Refresh End
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Launched and connected shader compiler UnityShaderCompiler after 0.03 seconds
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Scanning for USB devices : 0.171ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-Diamond Rush 2D
+2026-10-30 22:31:07.731 Unity[42664:900660] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x78ebe5cb40 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
+Unloading 87 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 9067 unused Assets / (22.5 MB). Loaded Objects now: 10109.
+Memory consumption went from 331.6 MB to 309.1 MB.
+Total: 22.391500 ms (FindLiveObjects: 0.822041 ms CreateObjectMapping: 0.271292 ms MarkObjects: 17.822791 ms  DeleteObjects: 3.314667 ms)
+
+2026-10-30 22:31:07.882 Unity[42664:900660] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x78ebe5d860 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
+Importing 'GUID: d73b5c1fcd30741159264c724c7bee3f - Path: Assets/Art/Gameplay/Angkor/bush_edge.png' with importer (TextureImporter)
+Imported 'GUID: d73b5c1fcd30741159264c724c7bee3f' -> (Import Result ID: '419873ff36777cdf00c6fcc2cb93bac2') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f6345d182e3a281d18a1d6529daacfe3 DependenciesID=78d641299b1cd797e1357f110f1192b2 StaticDependenciesID=098b3b64cd0e795bbe486243aea36762 
+Preloading 2 native plugins for Editor in 2.38 ms.
+Asset Pipeline Refresh (id=1a996da8c857047638837f688fa413bf): Total: 0.113 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 0c9ded75356ea4119a3380c2e0cb574c - Path: Assets/Art/Gameplay/Angkor/checkpoint_pad.png' with importer (TextureImporter)
+Imported 'GUID: 0c9ded75356ea4119a3380c2e0cb574c' -> (Import Result ID: '3da0f92199379891f2f140544e39de29') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ff15bf0c0df9df65f3b4933ea1443630 DependenciesID=daf8f5a2877ffb097ec587dca435e0bd StaticDependenciesID=233ae1300e584c1263244b8453160949 
+Preloading 2 native plugins for Editor in 2.38 ms.
+Asset Pipeline Refresh (id=94d4bc3e360804c5bb2b92c354fa9de0): Total: 0.020 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: d6188c7b8bff54a6a805b3876f190f97 - Path: Assets/Art/Gameplay/Angkor/dirt_soft.png' with importer (TextureImporter)
+Imported 'GUID: d6188c7b8bff54a6a805b3876f190f97' -> (Import Result ID: '5360ff6ad55a4b9325e44a7cf9fd53f6') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d875e8c54c89b4881b1c91ba861f8e92 DependenciesID=278327f7824acb8917b5f814edfc7ee7 StaticDependenciesID=7b7400af2093e812c5ce2b03997f1cb5 
+Preloading 2 native plugins for Editor in 2.38 ms.
+Asset Pipeline Refresh (id=b48c64d90d7424755859c58fcddfbc55): Total: 0.020 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: b427bc5f01dcc4ab9b3146d8478922a3 - Path: Assets/Art/Gameplay/Angkor/exit_door_closed.png' with importer (TextureImporter)
+Imported 'GUID: b427bc5f01dcc4ab9b3146d8478922a3' -> (Import Result ID: 'bd3d379549528e588c45d4afa7aa9f34') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ec5472d8a628e37289093a7942301869 DependenciesID=99aac86210ebe610f873ef039a11cd83 StaticDependenciesID=f048f45b46137766a8ca1ba0f567e37f 
+Preloading 2 native plugins for Editor in 2.28 ms.
+Asset Pipeline Refresh (id=078ce4965f8b54fe9aa7c451496c0890): Total: 0.025 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: eee403cfcccdc45dc93926f57d355438 - Path: Assets/Art/Gameplay/Angkor/exit_door_open.png' with importer (TextureImporter)
+Imported 'GUID: eee403cfcccdc45dc93926f57d355438' -> (Import Result ID: 'c1fe69528c8d6ae92edd648500a35c60') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=727c0ad5303c847e147af2574d5ce5c5 DependenciesID=4fa8f54595638aa20230dfce9f7cc668 StaticDependenciesID=a9c5d79d3aa46a60abcb0cae06f3d05b 
+Preloading 2 native plugins for Editor in 2.30 ms.
+Asset Pipeline Refresh (id=3a7c36162f9904f90b7da86f9c5e31cd): Total: 0.026 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: e8a5b22b4f4de45e09f0737143024b6f - Path: Assets/Art/Gameplay/Angkor/explorer_illustrated_idle.png' with importer (TextureImporter)
+Imported 'GUID: e8a5b22b4f4de45e09f0737143024b6f' -> (Import Result ID: 'bba8b68052444f181f334a7a7fe23e1b') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9668e85ecc90362c808bf1be1476eaf9 DependenciesID=b9acfda227669b2c3da53d8e53933f19 StaticDependenciesID=5164c9f3f7d93832eeca790f6e2ebb56 
+Preloading 2 native plugins for Editor in 2.35 ms.
+Asset Pipeline Refresh (id=6ee8d35dd7a66458c9f32f938ca4ab39): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 90c464fa76e214068ae78aee5091f9a7 - Path: Assets/Art/Gameplay/Angkor/floor_cracked.png' with importer (TextureImporter)
+Imported 'GUID: 90c464fa76e214068ae78aee5091f9a7' -> (Import Result ID: '5fe23779ef9959af85992b10ef898fe3') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d4ebef884e65c1fb88af213657135814 DependenciesID=6c0538e93d2ce6e848072254cc5bf3cf StaticDependenciesID=e9d02abdb4aba69a3dabd2e773df13ad 
+Preloading 2 native plugins for Editor in 2.37 ms.
+Asset Pipeline Refresh (id=dfdad1bbb74504c6585af86bcc856ab0): Total: 0.020 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: c6398a7ed290a4162a04391136299e1a - Path: Assets/Art/Gameplay/Angkor/floor_moss.png' with importer (TextureImporter)
+Imported 'GUID: c6398a7ed290a4162a04391136299e1a' -> (Import Result ID: 'fec0d856e5b9c0b408a76398bfca850f') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ee434a1fe3c5e0ad657e850427c7137e DependenciesID=19052ebbb1ac9e5d2471cf4f3997e3ae StaticDependenciesID=b6f66fd657b882e5dbb75b9ddd563803 
+Preloading 2 native plugins for Editor in 2.34 ms.
+Asset Pipeline Refresh (id=28e1d8e358c8e48eeaac0d686b0f21e7): Total: 0.025 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 47b81c952b8ca4daaaf6de7af4d7044e - Path: Assets/Art/Gameplay/Angkor/floor_stone.png' with importer (TextureImporter)
+Imported 'GUID: 47b81c952b8ca4daaaf6de7af4d7044e' -> (Import Result ID: 'a57741a41355e88621c03c2fa95a35dd') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=819c9fa8d29e81a99f75670a17a02ae9 DependenciesID=822c515befaa472b3f0956a53dfdd825 StaticDependenciesID=09bd8c8c38bd0d39b8a25fcddaeeb9bd 
+Preloading 2 native plugins for Editor in 2.35 ms.
+Asset Pipeline Refresh (id=c04769f1f9dfa4d3783790201dc7b52c): Total: 0.022 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 9283915012526476aa0a560ebf11767a - Path: Assets/Art/Gameplay/Angkor/floor_stone_alt.png' with importer (TextureImporter)
+Imported 'GUID: 9283915012526476aa0a560ebf11767a' -> (Import Result ID: '455824fb442f9ac0d7bab7b3599de0dc') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=84f66254fc86bb06170caed510a2032b DependenciesID=b99bea44dcf0f84bd5e73a83568639ca StaticDependenciesID=9a34cbb2a676ad26a71f757a32856932 
+Preloading 2 native plugins for Editor in 2.56 ms.
+Asset Pipeline Refresh (id=7cd455c24bca44c7d94518b66d86acb3): Total: 0.021 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 145f9b4b6ece44e33a318a5f9e32fcba - Path: Assets/Art/Gameplay/Angkor/jungle_fill.png' with importer (TextureImporter)
+Imported 'GUID: 145f9b4b6ece44e33a318a5f9e32fcba' -> (Import Result ID: '44d60debe2be64c119e6e5074d6b532d') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=788e56a2f08d8c4d72e8a4574348a8af DependenciesID=c8342e7f1b71d3a8f72c671a824c35b6 StaticDependenciesID=877636792c8fba7d2223b52e90423118 
+Refreshing native plugins compatible for Editor in 2.69 ms, found 4 plugins.
+Preloading 2 native plugins for Editor in 2.72 ms.
+Asset Pipeline Refresh (id=a6ce605e70d334d878acf5d94726bc0e): Total: 0.026 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: a76b9321752c74388aa5523d1f870b00 - Path: Assets/Art/Gameplay/Angkor/red_diamond.png' with importer (TextureImporter)
+Imported 'GUID: a76b9321752c74388aa5523d1f870b00' -> (Import Result ID: '269aa0fd87666ff0510559ec33a8b74c') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ec06a016bb4ec594c8cdbb851f2b4c6 DependenciesID=6a81bedb9afbaffb0a33c11ba1de19ab StaticDependenciesID=f2a2ba274f3603ae6af8b2a6789afb3b 
+Preloading 2 native plugins for Editor in 2.54 ms.
+Asset Pipeline Refresh (id=b332ed83e854d46828569372d63263c9): Total: 0.023 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 7bebf8047556c4d26a6922ecad63f0f2 - Path: Assets/Art/Gameplay/Angkor/torch_wall.png' with importer (TextureImporter)
+Imported 'GUID: 7bebf8047556c4d26a6922ecad63f0f2' -> (Import Result ID: 'f018c03178583b71b8f62042a730669d') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=186446119a85c3fd59b8bb25c86cb1ad DependenciesID=58410780850666a362f13902ef8ae4ae StaticDependenciesID=3c69ddc4bba4393d9b6b1b4c09138538 
+Preloading 2 native plugins for Editor in 2.50 ms.
+Asset Pipeline Refresh (id=a917ea95881404a0c81b5537f79b35be): Total: 0.023 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 883315a832d0c4e35a97684f1e27b6bb - Path: Assets/Art/Gameplay/Angkor/wall_block.png' with importer (TextureImporter)
+Imported 'GUID: 883315a832d0c4e35a97684f1e27b6bb' -> (Import Result ID: '08a124310dbfb89fcfba35f405ae66db') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=aa0207bc77a9897339bfef7be5f7ff56 DependenciesID=8d9cc710d703ff8c0ad1e219fa71564e StaticDependenciesID=82a8db0ce3c5e686db68b915006f8c2d 
+Preloading 2 native plugins for Editor in 2.36 ms.
+Asset Pipeline Refresh (id=9e388ef5150144522bbd77d96fe47cf2): Total: 0.021 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 2923f20610bce42b59c6b8715595e7a2 - Path: Assets/Art/Gameplay/Angkor/wall_top.png' with importer (TextureImporter)
+Imported 'GUID: 2923f20610bce42b59c6b8715595e7a2' -> (Import Result ID: 'fbc87777a890637e1987ca80b08c3a3a') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=09fe7cd5162857422048be6198b977f0 DependenciesID=89acc1461e7b2b737b12dc4c522fe86f StaticDependenciesID=21c2577ed1dbac671e4e5d06a2631275 
+Preloading 2 native plugins for Editor in 2.65 ms.
+Asset Pipeline Refresh (id=f1ec4386ebf8242f0bc83c56ebf9da6f): Total: 0.020 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Opening scene 'Assets/Scenes/GameplayLevel1.unity'
+Unloading 61 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/GameplayLevel1.unity'
+	Deserialize:            41.023 ms
+	Integration:            82.937 ms
+	Integration of assets:  0.845 ms
+	Thread Wait Time:       -0.003 ms
+	Total Operation Time:   124.802 ms
+Unloading 46 unused Assets / (2.8 KB). Loaded Objects now: 10731.
+Memory consumption went from 292.0 MB to 292.0 MB.
+Total: 21.131875 ms (FindLiveObjects: 0.688166 ms CreateObjectMapping: 0.160292 ms MarkObjects: 20.017667 ms  DeleteObjects: 0.041750 ms)
+
+Importing 'GUID: 0000000000000000b000000000000000 - Path: ProjectSettings/EditorBuildSettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 0000000000000000b000000000000000' -> (Import Result ID: '10bb21dd9b61bdfbb9bbcc4a5c2c57d2') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=0a89a5c5f492143e0fa186859e17ba6f DependenciesID=7dfe7c303eeef61cd9d011aa0324d12b StaticDependenciesID=48b767b7b3088181a0f624ca2f3a5938 
+Importing 'GUID: 2e498d1c8094910479dc3e1b768306a4 - Path: Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 2e498d1c8094910479dc3e1b768306a4' -> (Import Result ID: 'eb3b29e98a047052197ded6d5083949f') in 0.005 seconds [static dependencies only]. Details - ImportResultOutputID=15c8c079d336d28f621b2cb41a27d1c5 DependenciesID=6e38a3e3a73e2811ddd9520b7c72b154 StaticDependenciesID=130fe7c2059fe7211116da961a00df33 
+Preloading 2 native plugins for Editor in 2.25 ms.
+Asset Pipeline Refresh (id=7bc9a0f070c5a44c0bd43a241a437b3a): Total: 0.091 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: b64825ce62d274733a6f4d280c718aff - Path: Assets/Scenes/GameplayLevel1.unity' with importer (DefaultImporter)
+Imported 'GUID: b64825ce62d274733a6f4d280c718aff' -> (Import Result ID: '812e7fa200e0a33abde17fc3ae9fe713') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=b04494e710c8312b6be8f42d26e2ab51 DependenciesID=e167c55fd985bd846693b82b649ff7a3 StaticDependenciesID=b3da0d05108ecafc080c301b6b598000 
+Preloading 2 native plugins for Editor in 2.57 ms.
+Asset Pipeline Refresh (id=d20ee6b1359974a95a0954c51c3f07d4): Total: 0.050 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+ANGKOR_ART_INSTALLED Assets/Scenes/GameplayLevel1.unity
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+AngkorArtIntegration:InstallExistingScenes () (at Assets/Editor/AngkorArtIntegration.cs:64)
+AngkorArtVerification:Run () (at Assets/Editor/AngkorArtVerification.cs:24)
+
+(Filename: Assets/Editor/AngkorArtIntegration.cs Line: 64)
+
+Opening scene 'Assets/Scenes/GameplayLevel2.unity'
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/GameplayLevel2.unity'
+	Deserialize:            21.661 ms
+	Integration:            10.649 ms
+	Integration of assets:  0.040 ms
+	Thread Wait Time:       0.022 ms
+	Total Operation Time:   32.371 ms
+Unloading 193 unused Assets / (231.8 KB). Loaded Objects now: 10753.
+Memory consumption went from 316.7 MB to 316.5 MB.
+Total: 18.884375 ms (FindLiveObjects: 0.891042 ms CreateObjectMapping: 0.150000 ms MarkObjects: 17.422541 ms  DeleteObjects: 0.240292 ms)
+
+Importing 'GUID: d8a30765d3914454b4bb977351764276 - Path: Assets/Scenes/GameplayLevel2.unity' with importer (DefaultImporter)
+Imported 'GUID: d8a30765d3914454b4bb977351764276' -> (Import Result ID: '68dde579ef88043a7956f27dd36f026f') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=ab1815235c555155584cf52822ca4b0c DependenciesID=0441c76a6dc04157d41628ee2369f1f3 StaticDependenciesID=d4e671a3814b4868bb1ee5c6c96d9726 
+Preloading 2 native plugins for Editor in 2.38 ms.
+Asset Pipeline Refresh (id=ddda0518be46a4c5fb788dd1e2fe6f41): Total: 0.056 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+ANGKOR_ART_INSTALLED Assets/Scenes/GameplayLevel2.unity
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+AngkorArtIntegration:InstallExistingScenes () (at Assets/Editor/AngkorArtIntegration.cs:64)
+AngkorArtVerification:Run () (at Assets/Editor/AngkorArtVerification.cs:24)
+
+(Filename: Assets/Editor/AngkorArtIntegration.cs Line: 64)
+
+Opening scene 'Assets/Scenes/GameplayLevel1.unity'
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/GameplayLevel1.unity'
+	Deserialize:            8.554 ms
+	Integration:            11.038 ms
+	Integration of assets:  0.028 ms
+	Thread Wait Time:       0.009 ms
+	Total Operation Time:   19.629 ms
+Unloading 191 unused Assets / (3.7 MB). Loaded Objects now: 10755.
+Memory consumption went from 320.2 MB to 316.5 MB.
+Total: 20.124500 ms (FindLiveObjects: 0.610792 ms CreateObjectMapping: 0.228292 ms MarkObjects: 18.917708 ms  DeleteObjects: 0.203667 ms)
+
+[Project] Loading completed in 10.908 seconds
+	Project init time: 				9.368 seconds
+		Template init time: 		0.000 seconds
+		Package Manager init time: 		0.320 seconds
+		Asset Database init time: 		0.579 seconds
+		Global illumination init time: 	0.001 seconds
+		Assemblies load time: 			1.384 seconds
+		Unity extensions init time: 	0.024 seconds
+		Asset Database refresh time: 	6.205 seconds
+	Scene opening time: 			1.377 seconds
+##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1793379669070,"processId":42664,"projectLoad":10.907653208,"projectInit":9.368388958,"templateInit":0.0,"packageManagerInit":0.319557125,"assetDatabaseInit":0.578763416,"globalIlluminationInit":0.001178375,"assembliesLoad":1.384234542,"unityExtensionsInit":0.024343458,"assetDatabaseRefresh":6.204593541,"sceneOpening":1.377040125}
+##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1793379669070,"processId":42664,"editorVersion":"6000.6.6f1 (d20c9ac777da)","branch":"6000.6/staging","buildType":"Release","platform":"OSX"}
+Subscribe to USB device events
+Scanning for USB devices : 0.112ms
+Thread 0x7118433000 may have been prematurely finalized
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            4.663 ms
+	Integration:            119.442 ms
+	Integration of assets:  0.022 ms
+	Thread Wait Time:       0.008 ms
+	Total Operation Time:   124.134 ms
+Worker ready: AssetImportWorkerHW0 0
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Successfully resolved entitlement details
+2026-10-30 22:31:09.610 Unity[42664:900660] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x78ebe57980 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
+Start Indexing on Editor startup
+[Indexing] Starting Initial Indexing for Assets
+Created GICache directory at /Users/franklinsamuvel/Library/Caches/com.unity3d.UnityEditor/GiCache. Took: 0.002s, timestamps: [11.171 - 11.173]
+Request timed out while processing request "https://public-cdn.cloud.unity3d.com/config/production", HTTP error code 0
+.[UnityConnect] Request timed out.
+[INFO ] [relay] relay.startup port=9001 mcpClientPort=9002 editorPid=42664
+[INFO ] [relay] log === RELAY SERVER STARTED === (unity-ai-relay v1.0.12-build.99)
+[INFO ] [relay] log TLS trust: NODE_USE_SYSTEM_CA=on systemCAs=4 bundledCAs=145
+[INFO ] [relay] log Starting relay server...
+[INFO ] [relay] log Command line arguments: ["bun","/$bunfs/root/relay_mac_arm64","--relay","--port","9001","--mcp-client-port","9002","--editor-pid","42664","--shutdown-delay","180","--log-dir","/private/tmp/DiamondRush-AngkorR02-ul_v91m0/Logs"]
+[INFO ] [relay] log Parsed config: {"port":9001,"mcpClientPort":9002,"editorPid":"42664","shutdownDelaySeconds":180}
+[INFO ] [relay] log Initializing relay components...
+[INFO ] [relay] log Creating RelayEditor...
+[INFO ] [relay] log WebSocket server started
+[INFO ] [relay] log Relay server initialization completed
+[INFO ] [relay] log MCP Client initialized at port: 9002
+[INFO ] [relay] log Unity MCP Relay server started | Port: 9002 | Endpoints: /mcp/start-server, /mcp/stop-server, /mcp/server-status, /mcp/call-tool
+[INFO ] [relay] log Unity client connected with ID: editor-42664-fs84xi (relay 1.0.12-build.99)
+[INFO ] [relay] connection.established clientId=editor-42664-fs84xi port=9001
+[INFO ] [relay] log [shell-env] PATH augmented with shell environment (34 entries)
+ANGKOR_RUNTIME_VERIFICATION_PASS
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+AngkorArtVerification:Tick () (at Assets/Editor/AngkorArtVerification.cs:64)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions () (at /Users/bokken/build/output/unity/unity/Editor/Mono/EditorApplication.cs:412)
+
+(Filename: Assets/Editor/AngkorArtVerification.cs Line: 64)
+
+MonoPathRemapper: Attempts to remap: 87240; Successful remaps: 35300
+Thread 0x713171f000 may have been prematurely finalized
+Serialized file version minimum: 22, current 23
+Curl error 42: Callback aborted
+Pipeline Server stopped
+Clearing [LiberationSans SDF - Fallback] dynamic font asset data.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TMPro.EditorEventCallbacks/<>c:<InitializeFontAssetResourceChangeCallBacks>b__0_0 () (at ./Library/PackageCache/com.unity.ugui@0b1771797efc/Editor/TMP/TMP_EditorResourceManager.cs:36)
+UnityEditor.EditorApplication:Internal_EditorApplicationQuit () (at /Users/bokken/build/output/unity/unity/Editor/Mono/EditorApplication.cs:128)
+AngkorArtVerification:Tick () (at Assets/Editor/AngkorArtVerification.cs:66)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions () (at /Users/bokken/build/output/unity/unity/Editor/Mono/EditorApplication.cs:412)
+
+(Filename: ./Library/PackageCache/com.unity.ugui@0b1771797efc/Editor/TMP/TMP_EditorResourceManager.cs Line: 36)
+
+[INFO ] [relay] log Shutdown request received from client editor-42664-fs84xi
+[INFO ] [relay] log Unity client requested immediate shutdown - shutting down now, reason: Shutdown requested by client
+[INFO ] [relay] log Shutdown: Initiating graceful shutdown: Shutdown requested by client
+Killing ADB server in 0.049815 seconds.
+Importing 'GUID: 2e498d1c8094910479dc3e1b768306a4 - Path: Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 2e498d1c8094910479dc3e1b768306a4' -> (Import Result ID: '0925b7a61da9540cd243d5d0c5cc4705') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=15c8c079d336d28f621b2cb41a27d1c5 DependenciesID=886a909eb54ffa304b6dae9f8b0758da StaticDependenciesID=c8d12d1a64c4e85102684bad2d4dc783 
+Preloading 2 native plugins for Editor in 2.34 ms.
+Asset Pipeline Refresh (id=9fa0bdf54586242a080f876b1a701690): Total: 0.071 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Thread 0x71424c7000 may have been prematurely finalized
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+Thread 0x174413000 may have been prematurely finalized
+Thread 0x17449f000 may have been prematurely finalized
+Thread 0x17452b000 may have been prematurely finalized
+Thread 0x1745b7000 may have been prematurely finalized
+Thread 0x17475b000 may have been prematurely finalized
+Thread 0x1746cf000 may have been prematurely finalized
+Thread 0x174643000 may have been prematurely finalized
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+[Licensing::IpcConnector] LicenseClient-franklinsamuvel-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-franklinsamuvel channel disconnected successfully.
+Shut down UDS service system complete
+Lingering sessions upon destruction of worker manager
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+debugger-agent: Unable to listen on 45
+VBCSCompilerPreWarmer: requested VBCSCompiler shutdown

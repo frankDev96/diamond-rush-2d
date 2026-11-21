@@ -2,6 +2,8 @@
 
 Product: [GAME_PRD.md](GAME_PRD.md). Existing filename/import contract: [GAMEPLAY_ASSETS.md](GAMEPLAY_ASSETS.md). Staged work: [BLENDER_MAP_PLAN.md](BLENDER_MAP_PLAN.md).
 
+Current sequence: polished cropped prototype → visual review/refinement → full-map assembly → modular export and approved integration. Calibration is already available from [the graybox](COURTYARD_GRAYBOX.md). The third user reference governs graphics quality; the fourth governs full-map scale. Reuse the same camera, materials and collection kit when expanding the approved crop.
+
 1. Preserve the existing master and work in a separate Blender draft. Model reusable pieces in collections; assemble a preview using linked instances.
 2. Calibrate a floor/wall sample at the locked oblique camera before modeling the whole kit. Check screen-space grid pitch and floor fill at the final pixel size; camera scale 2 at 128×128 maps one projected unit to roughly 64 pixels, not 128.
 3. Keep a whole-map overview for art review and a close phone-scale crop for readability. Render individual sprites separately for the game.
@@ -15,4 +17,4 @@ Product: [GAME_PRD.md](GAME_PRD.md). Existing filename/import contract: [GAMEPLA
 
 Calibration floor; stone/moss/cracked visual variants; straight wall caps and corners; brown dirt; entrance arch; aligned exit closed/open; red gem; pad; torch; border vegetation. Reuse the current explorer for scale. Later add beige face-boulder, green snake, purple gem/chests, fire/spear states and cracked breakable stone when their stages are approved.
 
-No new sprite stems or manifest rows are claimed delivered in this documentation phase. Animation work follows after static art approval; verify common feet baseline, camera and lighting across walk frames before import.
+The [visual review package](ANGKOR_VISUAL_REVIEW.md) now includes an editable crop, complete map and five isolated size samples outside Assets. These are not shipping sprites: framing, tiling, pivots and animation remain pending. Verify common feet baseline, camera and lighting across walk frames before import.

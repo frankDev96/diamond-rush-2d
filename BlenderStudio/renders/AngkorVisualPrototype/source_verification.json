@@ -1,0 +1,74 @@
+{
+  "Angkor_Visual_Prototype": {
+    "scenes": 9,
+    "packed_images": 3,
+    "collection_instances": 227,
+    "camera_degrees": [
+      45.000001,
+      0.0,
+      0.0
+    ]
+  },
+  "Angkor_Full_Map": {
+    "scenes": 14,
+    "packed_images": 3,
+    "collection_instances": 1160,
+    "camera_degrees": [
+      45.000001,
+      0.0,
+      0.0
+    ],
+    "independent_red_objects": 3
+  },
+  "floor_128.png": {
+    "dimensions": [
+      128,
+      128
+    ],
+    "alpha_range": [
+      0.0,
+      1.0
+    ]
+  },
+  "wall_128.png": {
+    "dimensions": [
+      128,
+      128
+    ],
+    "alpha_range": [
+      0.0,
+      1.0
+    ]
+  },
+  "dirt_128.png": {
+    "dimensions": [
+      128,
+      128
+    ],
+    "alpha_range": [
+      0.0,
+      1.0
+    ]
+  },
+  "red_diamond_128.png": {
+    "dimensions": [
+      128,
+      128
+    ],
+    "alpha_range": [
+      0.0,
+      1.0
+    ]
+  },
+  "explorer_160x256.png": {
+    "dimensions": [
+      160,
+      256
+    ],
+    "alpha_range": [
+      0.0,
+      1.0
+    ]
+  },
+  "scope": "Saved Blender source and sample-image checks; no Unity runtime or device test"
+}

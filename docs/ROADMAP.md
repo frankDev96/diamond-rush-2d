@@ -1,13 +1,15 @@
 # Development roadmap
 
-Status: proposed; game changes await approval. The immediate request is Blender map creation, so the first sprint is an isolated art graybox, not a gameplay rewrite. Detailed tasks, dependencies, risk and deliverables are in [BLENDER_MAP_PLAN.md](BLENDER_MAP_PLAN.md).
+Status: calibration, crop production and provisional full-map assembly are complete. [Review files and editing instructions](ANGKOR_VISUAL_REVIEW.md) are available. User visual acceptance is pending; Unity integration has not started.
+
+Update: the user subsequently authorized asset integration. [R02 art is installed](ANGKOR_UNITY_INTEGRATION.md) in existing Level 1/2 scenes, with a Level 1 runtime smoke check. Further full-map layout work remains held; directional illustrated animation and phone testing remain open.
 
 | Priority | Work | Dependency / acceptance |
 | --- | --- | --- |
-| 1 | Approve map scope and teaching order | Reviewed PRD and Stage 1–2 scope |
-| 2 | Blender projection calibration and Courtyard graybox | Separate draft, square tile proof, overview and phone-scale crop |
-| 3 | Modular stone/moss/dirt/gate/gem kit | Approved graybox; consistent framing and readable paths |
-| 4 | Integrate and verify one safe Unity slice | Approved renders; move/dig/3-reds/unlock/exit and touch pass |
+| 1 | Review the delivered crop against the graphics reference | User feedback on materials, silhouettes, lighting and phone-scale clarity |
+| 2 | Apply crop feedback to the shared kit | Update both review sources consistently; visual acceptance pending |
+| 3 | Review/refine the complete 40×26 map draft | Overview, framing and static route delivered; settle room density and live zoom |
+| 4 | Export, integrate and verify approved art in Unity | Reviewed map and import samples; actual camera, movement, digging, collection, unlock and exit checks |
 | 5 | Repair L3–9 layout/build preconditions | Correct counts, reachable goals, mechanic-aware validation; scenes build successfully |
 | 6 | Complete boulder and hazard rules | Support/fall/crush/fire tests, stationary contact, synchronized spear visuals |
 | 7 | Finish checkpoint, health/lives and perfect clear | Approved reset/death/replay rules; exact one-life return cost and reward accounting |

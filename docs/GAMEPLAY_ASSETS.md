@@ -4,15 +4,34 @@ Spec sheet for every sprite the Level 1 gameplay scene uses. Product rules live 
 
 ## Current production note — 2026-10-30
 
+**Current shipping override:** the user authorized installation of the R02 kit. Fifteen PNGs are now installed in `Assets/Art/Gameplay/Angkor/`, with canonical copies in `ArtSource/Gameplay/AngkorBlenderR02/`. Existing Level 1/2 scenes use them; see [integration report](ANGKOR_UNITY_INTEGRATION.md). The legacy source/history tables below are superseded for these files:
+
+| Files | Pixels | Current source / framing |
+| --- | --- | --- |
+| `floor_stone`, `floor_stone_alt`, `floor_moss`, `floor_cracked` | 128×128 | R02 modeled slabs, full-bleed mortar backing |
+| `wall_block`, `wall_top` | 128×128 | R02 carved wall bands; calibrated cap/front framing |
+| `dirt_soft` | 128×128 | Brown crumbly earth, stable cell footprint, no bush sway |
+| `red_diamond`, `checkpoint_pad`, `torch_wall` | 128×128 | R02 modular modeled props; torch available for decoration |
+| `bush_edge` | 256×256 | Painted foliage cutout rendered through Blender |
+| `jungle_fill` | 256×256 | Periodic foliage assembly on opaque backing; Repeat wrap |
+| `exit_door_closed`, `exit_door_open` | 384×384 | R02 carved gateway, identical framing; runtime width 2.7 cells and sockets at 40% frame height |
+| `explorer_illustrated_idle` | 160×256 | Feet pivot `(0.5, 0.04)`, single illustrated pose with procedural movement/mirroring; directional sheets pending |
+
+All names above have `.png` extensions and import at 128 PPU, Full Rect, bilinear, no mipmaps and uncompressed RGBA. All other pivots are centered. Border foliage now sorts at 3, behind door 4 and sockets 5. Existing walk sheets remain available when the illustrated override is cleared. This section supersedes the earlier uninstalled-review status below.
+
+New review assets now exist outside Assets: [crop/full-map delivery](ANGKOR_VISUAL_REVIEW.md), packed painted textures, reusable Blender collections and five isolated size samples. They have not replaced the shipping contract below. Static appearance, export framing/pivots and runtime installation remain pending acceptance.
+
 The tables below describe the existing asset contract and historical art choices; they do not certify complete gameplay. The new map workflow is proposed in [BLENDER_MAP_PLAN.md](BLENDER_MAP_PLAN.md) and [ASSET_PIPELINE.md](ASSET_PIPELINE.md). Preview new Blender art outside `Assets/` until its integration is approved. The existing direct renderer does not isolate objects or offer a preview-output option.
 
 The current brief calls for brown diggable dirt; the green grass-like sprite described below is a known discrepancy. Secret-chest extra-life rewards are a requirement, but current code awards fixed purple only. Calibration must prove square screen cells and tile framing: zero camera yaw alone does not remove 45° ground foreshortening. No new sprites or import settings were changed during this documentation update.
+
+Latest visual direction: the third image in the user's four-reference message sets the graphics target; the fourth sets map extent/framing. Produce a polished crop before expanding the full map. Existing art is reusable only where it matches the reviewed style; the current explorer remains a scale reference until its illustrated treatment is reviewed. See [the revised plan](BLENDER_MAP_PLAN.md).
 
 ## Pipeline
 
 | Step | Rule |
 | --- | --- |
-| Style | Painterly semi-realistic, soft lighting, material texture (stone grain, fabric, scales, gem refraction). Warm jungle-temple palette. Oblique top-down (Zelda-style): walls show a front face, characters stand upright. No thick cartoon outlines, no baked text. Level 2 map mockup is style reference only — do not ship potions, energy cans, blue gems, grappling hook, or focus/vitality bars from that mockup (PRD). |
+| Style | Polished illustrated game art matching the user's third reference: worn gray-green stone, authored texture variation, controlled dark silhouettes/creases, painted shading, rich layered greens, brown dirt and warm torchlight. Oblique presentation shows wall fronts and upright characters. Keep text separate. Reference props and counters do not add mechanics. This replaces the earlier semi-realistic/no-outline direction. |
 | Source | Generated JPG in `ArtSource/Gameplay/Angkor/` (outside `Assets`). Flat **#FF00FF** background; **#00FF00** when the subject is purple/magenta. Full-bleed tiles have no background. Modeled world sprites (explorer, boulder, wall caps, diamonds, snakes) are rendered from `BlenderStudio/DiamondRush_Oblique.blend` by the diamond-rush-blender skill, already transparent, straight into the output folder. |
 | Processing | **Diamond Rush > Process Gameplay Art** (`Assets/Editor/GameplayArtImporter.cs`) or `node ArtSource/Gameplay/process_art.mjs`. Corner-pixel chroma key, un-blend, despill, trim (alpha > 0.05, 2px pad), supersampled resize. |
 | Output | `Assets/Art/Gameplay/Angkor/*.png` |

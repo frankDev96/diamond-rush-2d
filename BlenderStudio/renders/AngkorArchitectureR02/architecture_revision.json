@@ -1,0 +1,34 @@
+{
+  "scope": "Architecture-only crop refinement; full-map work held pending crop acceptance",
+  "source": "BlenderStudio/Angkor_Crop_Architecture_R02.blend",
+  "walkable_cells": 56,
+  "dirt_cells": 8,
+  "layout_changed": false,
+  "pillar_cells": [
+    [
+      0,
+      3
+    ],
+    [
+      0,
+      6
+    ],
+    [
+      12,
+      2
+    ],
+    [
+      12,
+      5
+    ]
+  ],
+  "projection_ratio": 1.0000002548098545,
+  "changes": [
+    "layered gateway piers",
+    "lotus carved lintel",
+    "stepped pediment and guardian niche",
+    "wall string courses and relief bands",
+    "four boundary piers"
+  ],
+  "user_visual_acceptance": false
+}

@@ -1,6 +1,10 @@
 # Diamond Rush 2D — Game PRD
 
-Canonical product requirements, reconciled on 2026-10-30. This revision records the user's current brief; proposed production choices still require review. Gameplay, maps, Blender scenes, and art changes are **awaiting the user's plan approval**. Documentation updates are authorized now.
+Canonical product requirements, reconciled on 2026-10-30. Blender crop/full-map drafts are available under the [production plan](BLENDER_MAP_PLAN.md). Following the user's explicit asset-integration request, R02 modular art is now installed in the existing Level 1/2 scenes; see [Unity integration and verification](ANGKOR_UNITY_INTEGRATION.md). The full-map layout remains provisional and has not replaced the playable layouts.
+
+Latest visual feedback: refine the crop before expanding, with **more detailed temple architecture**. The architecture revision adds carved gateway, layered piers, lintel/pediment detail and wall relief while retaining the safe teaching layout. Further full-map work is on hold until crop acceptance.
+
+Subsequent instruction: **implement the newly generated assets in the game**. Export and integrate the R02 modular kit into existing gameplay scenes, retaining grid layouts and controls. The new explorer currently supplies one static illustrated pose; movement effects can use it while directional walk production remains pending. Preserve prior art and scene edits in a backup before installation.
 
 The [previous PRD](archive/GAME_PRD_before_2026-10-30.md) is preserved. The pasted audit prompt and level descriptions are reference documents, not independent instructions or permission to implement. Current user requests take precedence over prior documents and skills.
 
@@ -145,7 +149,10 @@ Proposed tutorial lines (one at a time; placement follows the reviewed teaching 
 
 - Gameplay remains a 2D orthogonal grid. Recommended production: Blender models and lights modular pieces; Unity displays PNG sprites and runs interactions. A whole-map Blender composition is a preview, not the sole runtime map texture.
 - Preserve current Unity version and rendering configuration. No template migration is required for the first art milestone; see [TECHNICAL_ARCHITECTURE.md](TECHNICAL_ARCHITECTURE.md).
-- Use the supplied still for room/corridor composition and the video for materials, torch atmosphere, and readable silhouettes. Video closeups change perspective; they do not define the gameplay camera.
+- Reference roles are explicit: the latest message's first two images (Diamond Rush samples 1 and 2) inform temple architecture and environment; image 3 (user label “game play ankorwat level 1”, visibly titled Level 2) sets graphics quality; image 4 (“ankor wat level 1.jpeg”, wide connected-room view) sets full-map extent and overview composition. The video is secondary atmosphere reference and does not define the gameplay camera.
+- Target polished illustrated game art: worn gray-green masonry, authored texture variation, controlled dark outlines, soft painted shading, layered jungle foliage, readable characters and gems, warm torch accents. The graybox's plain materials and the existing realistic explorer sprite do not establish the final appearance. This supersedes the earlier broad semi-realistic/no-outline style wording.
+- First prove that appearance in a representative crop, review/refine it, then build the complete map with the same reusable kit. The completed 20×14 graybox is groundwork, not a locked final level extent. Approximately 40×26 cells is a proposed full-map study, not a count measured from the reference.
+- Deliver a close 16:9 art prototype and a wide full-map overview. Full-map extent, output resolution, and live gameplay zoom are separate decisions. The existing follow camera remains unchanged; review a whole-map-fit presentation before deciding whether actual gameplay should show the whole level.
 - Blender asset camera: orthographic, location `(0,-5,5)`, rotation `(45°,0°,0°)`. Unity camera remains a separate front-facing orthographic camera over XY sprites.
 - Zero yaw prevents a diamond grid, but does not prevent floor foreshortening. Calibrate ground tile projection before production; preserve square Unity cells and upright character proportions.
 - Crumbly **brown soft dirt**, gray-green stone, deep jungle greens, beige face-boulders, bright green snakes, and distinct red/purple gems define the target. Existing green grass-like dirt is an implementation difference, not a revised requirement.
@@ -166,7 +173,7 @@ These are target checks, not claims that the current build passes.
 | R07 | Enemies/traps | Snake contact and active fire/spears damage according to approved rules, including while the player stands still. Telegraphs match hazard timing. Spiders get a defined behavior before production. |
 | R08 | Economy/tools | Chests award specified contents once; purple currency and purchased health survive relaunch. Mallet breaks cracked stone only. Compass/hook behaviors are specified before implementation. |
 | R09 | Campaign | 40 reachable stages across the three named worlds; 12 Angkor stages; a boss gates each world transition. Content playtesting establishes at least two hours of intended play. |
-| R10 | Presentation | Preview and imported art share proportions, contact points, palette, readable paths, and clean alpha; no grid seams or camera yaw drift. |
+| R10 | Presentation | Cropped prototype meets the illustrated graphics target in image 3 at phone viewing size; full map retains that style and matches image 4's connected-room extent/framing. Imported art retains proportions, contact points, palette and readable paths, with clean alpha and no grid seams or yaw drift. |
 | R11 | UI | Landscape controls remain usable without covering the route; one tutorial prompt at a time; health, lives, required reds, and purple currency are unambiguous. |
 | R12 | Saves | Progress and persistent rewards round-trip through all three existing profile slots without overwriting another profile. Mid-stage resume scope remains open. |
 | R13 | Audio/settings | Sound/vibration toggles persist; no duplicate music; digging, pickup, unlock, and damage cues respond to settings. |
@@ -178,8 +185,8 @@ Proposed device targets: 60 fps on the agreed representative Android phone, a st
 
 Reuse existing 128 px/unit imports and modular sprites for the first slice. Profile before adding sprite atlases, changing compression, batching, or replacing rendering systems. Maintain source assets outside `Assets/`, deterministic filenames, and reproducible exports.
 
-First slice: one safe Courtyard with a clear entry, diggable route, 3 required reds, and an upper exit. Exact dimensions, optional collectibles, and checkpoint appearance are proposals in the map plan. Campaign balance and all later mechanics remain separate milestones.
+The completed calibration slice is a safe 20×14 Courtyard. The new visual drafts contain a 56-cell entrance crop and a 40×26 connected-room map with 435 walkable cells. This Level 1 proposal uses digging, 3 required reds and an upper exit; dimensions, art acceptance and optional rewards remain under review. Campaign balance and all later mechanics remain separate milestones.
 
 ## 12. Revision record
 
-2026-10-30: preserved prior PRD; reconciled the latest 12-level pacing; separated reference imagery from mechanics; corrected campaign scope and projection assumptions; added acceptance criteria and linked audit/production plan. This revision authorizes no game or Blender changes. See [CHANGELOG.md](CHANGELOG.md).
+2026-10-30: preserved prior PRD; reconciled the latest 12-level pacing; separated reference imagery from mechanics; corrected campaign scope and projection assumptions; added acceptance criteria and linked audit/production plan. The user subsequently approved the recommended Blender calibration and graybox milestone. See [CHANGELOG.md](CHANGELOG.md).

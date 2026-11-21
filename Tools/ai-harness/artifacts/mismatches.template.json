@@ -1,0 +1,19 @@
+{
+  "issues": [
+    {
+      "id": "VIS-001",
+      "screen": "",
+      "element": "",
+      "reference_box": null,
+      "actual_box": null,
+      "category": "geometry | missing_asset | typography | color | z_order | clipping | state | responsiveness",
+      "severity": "high | medium | low",
+      "evidence": [],
+      "hypothesis": "",
+      "candidate_files": [],
+      "minimal_change": "",
+      "verification": "NOT RUN",
+      "status": "open"
+    }
+  ]
+}

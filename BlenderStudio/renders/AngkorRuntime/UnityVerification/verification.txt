@@ -1,0 +1,2 @@
+PASS: Unity compilation, existing scene references, 128 PPU/feet pivot, illustrated player movement, left mirroring, dirt clearing, red pickup/three-red exit unlock, aligned gateway states.
+Screenshots captured from the running world camera; HUD/touch/device performance not tested.

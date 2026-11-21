@@ -7,6 +7,7 @@ public static class GameplayArtImporter
 {
     public const string SourceFolder = "ArtSource/Gameplay/Angkor/";
     public const string OutputFolder = "Assets/Art/Gameplay/Angkor/";
+    public const string BlenderSourceFolder = "ArtSource/Gameplay/AngkorBlenderR02/";
     public const int PixelsPerUnit = 128;
     public const int FrameWidth = 160;
     public const int FrameHeight = 256;
@@ -126,6 +127,8 @@ public static class GameplayArtImporter
         foreach (var entry in Entries)
             Process(entry);
 
+        InstallBlenderExports();
+
         AssetDatabase.Refresh();
         foreach (var entry in Entries)
         {
@@ -134,6 +137,21 @@ public static class GameplayArtImporter
         }
 
         Debug.Log("Diamond Rush gameplay art processed into " + OutputFolder);
+    }
+
+    public static void InstallBlenderExports()
+    {
+        if (!Directory.Exists(BlenderSourceFolder))
+            return;
+        Directory.CreateDirectory(OutputFolder);
+        foreach (var source in Directory.GetFiles(BlenderSourceFolder, "*.png"))
+        {
+            var filename = Path.GetFileName(source);
+            var destination = OutputFolder + filename;
+            File.Copy(source, destination, true);
+            AssetDatabase.ImportAsset(destination, ImportAssetOptions.ForceSynchronousImport);
+            ConfigureImporter(destination, FindEntry(filename));
+        }
     }
 
     public static bool HasProcessedArt()
@@ -176,6 +194,8 @@ public static class GameplayArtImporter
 
     static Entry FindEntry(string file)
     {
+        if (file == "explorer_illustrated_idle.png")
+            return new Entry(file, file, Mode.Full, FrameHeight) { feetPivot = true };
         foreach (var entry in Entries)
         {
             foreach (var output in entry.Outputs())
@@ -605,7 +625,9 @@ public static class GameplayArtImporter
         importer.ReadTextureSettings(settings);
 
         var changed = importer.textureType != TextureImporterType.Sprite
+            || importer.spriteImportMode != SpriteImportMode.Single
             || importer.spritePixelsPerUnit != PixelsPerUnit
+            || !importer.alphaIsTransparency
             || importer.mipmapEnabled
             || importer.filterMode != FilterMode.Bilinear
             || importer.wrapMode != wrap

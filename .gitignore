@@ -60,6 +60,12 @@ BlenderStudio/**/*.blend2
 # Scratch / audit renders (not shipped).
 BlenderStudio/renders/style_audit/
 
+# AI harness output is generated evidence, except the committed schema template.
+/Tools/ai-harness/artifacts/*
+!/Tools/ai-harness/artifacts/mismatches.template.json
+__pycache__/
+*.py[cod]
+
 # Local gameplay art sources + preview dumps (shipped sprites live in Assets/Art/Gameplay/).
 # Keep ArtSource/Gameplay/*.mjs and preview.html tracked.
 ArtSource/Gameplay/Angkor/

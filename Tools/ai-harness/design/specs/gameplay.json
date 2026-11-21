@@ -1,0 +1,9 @@
+{
+  "screen": "gameplay_angkor_level2",
+  "reference": "docs/prd/gameplay-angkor-level2.png",
+  "viewport": { "width": 1024, "height": 571, "device_scale_factor": 1 },
+  "state": { "level": 2, "locale": "en", "seed": 1, "animations": "settled" },
+  "elements": [],
+  "interactions": [],
+  "notes": "The PRD labels this as gameplay HUD style reference. Measure boxes and interaction outcomes from the approved image and running Unity scene before asserting them."
+}

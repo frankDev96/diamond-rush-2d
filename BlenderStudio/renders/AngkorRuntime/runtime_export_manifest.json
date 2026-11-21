@@ -1,0 +1,347 @@
+[
+  {
+    "file": "floor_stone.png",
+    "pixels": [
+      128,
+      128
+    ],
+    "collection": "Runtime full-bleed / floor_stone.png",
+    "ortho_scale": 1,
+    "target": [
+      0,
+      0,
+      -0.025
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "file": "floor_stone_alt.png",
+    "pixels": [
+      128,
+      128
+    ],
+    "collection": "Runtime full-bleed / floor_stone_alt.png",
+    "ortho_scale": 1,
+    "target": [
+      0,
+      0,
+      -0.025
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "file": "floor_moss.png",
+    "pixels": [
+      128,
+      128
+    ],
+    "collection": "Runtime full-bleed / floor_moss.png",
+    "ortho_scale": 1,
+    "target": [
+      0,
+      0,
+      -0.025
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "file": "floor_cracked.png",
+    "pixels": [
+      128,
+      128
+    ],
+    "collection": "Runtime full-bleed / floor_cracked.png",
+    "ortho_scale": 1,
+    "target": [
+      0,
+      0,
+      -0.025
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "file": "wall_block.png",
+    "pixels": [
+      128,
+      128
+    ],
+    "collection": "KIT / masonry cap 01",
+    "ortho_scale": 1.02,
+    "target": [
+      0,
+      0,
+      0.21
+    ],
+    "scale": [
+      1,
+      0.68,
+      0.7
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "file": "wall_top.png",
+    "pixels": [
+      128,
+      128
+    ],
+    "collection": "KIT / masonry cap 02",
+    "ortho_scale": 1.02,
+    "target": [
+      0,
+      0,
+      0.21
+    ],
+    "scale": [
+      1,
+      0.68,
+      0.7
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "file": "dirt_soft.png",
+    "pixels": [
+      128,
+      128
+    ],
+    "collection": "KIT / soft earth 00",
+    "ortho_scale": 1.02,
+    "target": [
+      0,
+      0,
+      0.08
+    ],
+    "scale": [
+      1,
+      0.9,
+      0.5
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "file": "red_diamond.png",
+    "pixels": [
+      128,
+      128
+    ],
+    "collection": "KIT / ruby pickup",
+    "ortho_scale": 0.78,
+    "target": [
+      0,
+      0,
+      0.36
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "file": "checkpoint_pad.png",
+    "pixels": [
+      128,
+      128
+    ],
+    "collection": "KIT / entrance sun pad",
+    "ortho_scale": 1.05,
+    "target": [
+      0,
+      0,
+      0.03
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "file": "torch_wall.png",
+    "pixels": [
+      128,
+      128
+    ],
+    "collection": "KIT / warm decorative torch",
+    "ortho_scale": 1.25,
+    "target": [
+      0,
+      0,
+      0.6
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "file": "bush_edge.png",
+    "pixels": [
+      256,
+      256
+    ],
+    "collection": "KIT / painted jungle 0",
+    "ortho_scale": 2.15,
+    "target": [
+      0,
+      0.3,
+      0.3
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "file": "jungle_fill.png",
+    "pixels": [
+      256,
+      256
+    ],
+    "collection": "Runtime dense jungle tile",
+    "ortho_scale": 1.5,
+    "target": [
+      0,
+      0,
+      0.02
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "file": "explorer_illustrated_idle.png",
+    "pixels": [
+      160,
+      256
+    ],
+    "collection": "KIT / painted explorer idle",
+    "ortho_scale": 1.4,
+    "target": [
+      0,
+      0.441,
+      0.441
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0.5,
+      0.04
+    ]
+  },
+  {
+    "file": "exit_door_closed.png",
+    "pixels": [
+      384,
+      384
+    ],
+    "collection": "Runtime gate / exit_door_closed.png",
+    "ortho_scale": 3.8,
+    "target": [
+      0,
+      0,
+      1.35
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "file": "exit_door_open.png",
+    "pixels": [
+      384,
+      384
+    ],
+    "collection": "Runtime gate / exit_door_open.png",
+    "ortho_scale": 3.8,
+    "target": [
+      0,
+      0,
+      1.35
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ]
+  }
+]

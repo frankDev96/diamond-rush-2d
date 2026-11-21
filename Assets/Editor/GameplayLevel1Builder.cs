@@ -241,6 +241,11 @@ public static class GameplayLevel1Builder
         worldSo.ApplyModifiedPropertiesWithoutUndo();
         MenuUiFactory.SetRef(so, "doorClosedSprite", Art("exit_door_closed.png"));
         MenuUiFactory.SetRef(so, "doorOpenSprite", Art("exit_door_open.png"));
+        if (File.Exists(GameplayArtImporter.BlenderSourceFolder + "exit_door_closed.png"))
+        {
+            so.FindProperty("doorWidthCells").floatValue = 2.7f;
+            so.FindProperty("doorSlotHeightNormalized").floatValue = 0.4f;
+        }
         MenuUiFactory.SetRef(so, "tilesRoot", tiles);
         MenuUiFactory.SetRef(so, "entitiesRoot", entities);
         so.FindProperty("cellSize").floatValue = 1f;
@@ -259,6 +264,9 @@ public static class GameplayLevel1Builder
         var renderer = visual.AddComponent<SpriteRenderer>();
         var walkUp = GameplayArtImporter.LoadFrames("explorer_walk_up");
         renderer.sprite = walkUp.Length > 1 ? walkUp[1] : Art("explorer_up.png");
+        var illustratedIdle = Art("explorer_illustrated_idle.png");
+        if (illustratedIdle != null)
+            renderer.sprite = illustratedIdle;
         renderer.sortingOrder = 10;
         var animator = visual.AddComponent<Animator>();
         animator.runtimeAnimatorController = null;
@@ -269,6 +277,7 @@ public static class GameplayLevel1Builder
         MenuUiFactory.SetRef(so, "visual", visual.transform);
         MenuUiFactory.SetRef(so, "spriteRenderer", renderer);
         MenuUiFactory.SetRef(so, "animator", animator);
+        MenuUiFactory.SetRef(so, "illustratedIdleSprite", illustratedIdle);
         MenuUiFactory.SetRef(so, "downSprite", Art("explorer_down.png"));
         MenuUiFactory.SetRef(so, "upSprite", Art("explorer_up.png"));
         MenuUiFactory.SetRef(so, "sideSprite", Art("explorer_side.png"));

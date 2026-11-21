@@ -30,6 +30,10 @@ Build a floor/wall calibration sample, then a linked-instance map graybox and ph
 
 Product and mechanics stay in `docs/GAME_PRD.md`. Filenames, pixel sizes, and pivots stay in `docs/GAMEPLAY_ASSETS.md`. Canvas and touch rules stay in the mobile-ui skill.
 
+The crop-first implementation has separate `Angkor_Visual_Prototype.blend` and `Angkor_Full_Map.blend` review sources. See [the editing and reproduction guide](../../../docs/ANGKOR_VISUAL_REVIEW.md). Their scripts under `BlenderStudio/scripts/` export previews outside Assets. Painted material textures and camera-facing foliage/explorer cards supplement modeled geometry; do not describe cards as rigged meshes or completed animation. Generation with `--replace` discards manual changes: preserve edited sources first. User visual acceptance and runtime export remain separate from review-file production.
+
+The user subsequently authorized integration of the new assets. R02 runtime sources are in `ArtSource/Gameplay/AngkorBlenderR02/`, exported by `BlenderStudio/scripts/export_angkor_runtime.py`. Use the Unity **Install Revised Angkor Art** menu to preserve existing scene objects; see [integration report](../../../docs/ANGKOR_UNITY_INTEGRATION.md). The importer reapplies these PNGs after legacy processing. The new illustrated explorer is a single-pose override with procedural movement; retain old walk assets and do not claim directional animation. Full-map layout expansion is still held.
+
 Companion skills, same view for this project and later games:
 
 - [oblique-hybrid-view](../oblique-hybrid-view/SKILL.md) — the only camera. Square grid, front faces, upright characters.

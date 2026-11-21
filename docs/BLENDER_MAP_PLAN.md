@@ -1,82 +1,120 @@
-# Angkor map — Blender production plan
+# Angkor Wat — cropped visual prototype, then full map
 
-Date: 2026-10-30. **For review; implementation has not started.**
+Status: following **“implement this plan,”** the crop, modular kit, size samples and complete full-map review draft have been produced. The full map was prepared provisionally while crop feedback is pending; visual acceptance has not been received. See [delivery and editing guide](ANGKOR_VISUAL_REVIEW.md). Unity integration remains separately scoped.
 
-## Intended result
+Subsequent authorized milestone completed: **implement the newly generated assets in the game**. The R02 kit is installed in existing Level 1/2 scenes, with a Level 1 Play Mode smoke check and runtime captures. See [integration report](ANGKOR_UNITY_INTEGRATION.md). Stage F has an initial static-art integration; illustrated directional animation and device acceptance remain pending. Full-map expansion remains held.
 
-Build the mossy temple map style in the supplied image using Blender, then use its modular renders in the existing Unity 2D game. Begin with a small safe Courtyard to learn the workflow and approve the art. Expand the same kit into the reference's interconnected chambers after the first slice passes review.
+Latest decision: the user selected **“Refine the crop before expanding”** and **“More detailed temple architecture.”** Hold Stage D/E work on the full map. Refine the crop's gateway, carved lintel, pediment, pillars and wall details in a separate revision, then obtain visual acceptance before applying them across the map.
 
-This is a proposal, not a replacement of the current levels. Existing L1 is 48×20 and L2 is 40×26. Keep both while the new map is reviewed. The Blender master currently has Camera, Key, and CellOrigin only; reusable world meshes must be made from the beginning.
+This plan replaces the earlier production sequence. The [previous plan](archive/BLENDER_MAP_PLAN_before_visual_prototype.md) and [completed graybox](COURTYARD_GRAYBOX.md) remain as history and reusable groundwork. Product mechanics remain in [GAME_PRD.md](GAME_PRD.md).
 
-## Reference interpretation
+## 1. The four references have different jobs
 
-The supplied still gives the composition: southwest entrance; carved idol hall to the northwest; an upper central chamber; a central hub; an eastern treasure room; and branching eastern/southern corridors. Keep mossy masonry, shallow wall fronts, warm torches, dark exterior, beige carvings, and bright gems. Named rooms are visual working labels, not new gameplay systems.
+The names below are the user's reference labels. Images are identified by their order in the latest message; they are not asserted to be local filenames.
 
-The 10.004-second video was sampled at approximately 0.50, 5.00, and 9.00 seconds. It shows a corridor view followed by a much closer angled treasure-room view. Use it for mood and material detail; maintain a single fixed oblique gameplay view. Do not reproduce its duplicated counters, blue gems, focus bars, hook buttons, potion props, or dense gem piles as approved mechanics.
+| Reference | Role | What we take from it |
+| --- | --- | --- |
+| Image 1: Diamond Rush sample 1, detailed stone courtyard | Architectural understanding | Masonry courses, archways, carved bands, pillars, floor variation, vegetation in corners and readable room structure. |
+| Image 2: Diamond Rush sample 2, Temple of Yaxil map | Environmental understanding | Connected chambers, courtyard/corridor rhythm, jungle surrounding the ruins, roots and foliage framing the rooms. |
+| Image 3: “game play ankorwat level 1”, colorful Courtyard gameplay image | **Primary graphics-quality target** | Rich illustrated stone, rounded worn edges, controlled dark outlines, painted shading, saturated foliage, brown earth, clear character and gem silhouettes, warm torchlight. |
+| Image 4: “ankor wat level 1.jpeg”, wide linked-room map | **Full-map extent and overview framing target** | Multiple distinct rooms visible together, narrow connectors, room spacing, southwest entry, upper exit landmark, dark jungle space between chambers. |
 
-## Proposed first Courtyard
+Image 3 visibly says Level 2; use it as the requested graphics reference without changing the stage's identity or teaching order. Labels, HUD values, enemies, traps, water, pressure plates and tools shown across the references do not define new mechanics. The first two images inform architecture; image 3 takes precedence when their rendering styles differ. The earlier video is secondary atmosphere reference.
 
-- Working name: **The Courtyard** (current L1 is named **THE GATES**; rename only after approval).
-- Proposed footprint: 20 columns × 14 rows, one gameplay cell per Unity unit, scrolling follow camera. Dimensions are a starting point for review, not a committed layout.
-- Southwest entry and safe starting area; a short dig corridor leads to a central courtyard.
-- Three required red diamonds: one along the introductory dig route and two in short branches. Each has a dirt interaction before collection. Proposed total is exactly three; current L1 has five total/three required.
-- Upper edge exit spans two adjacent cells. A return path reconnects the branches so the player can reach the exit without retracing a long maze.
-- Initial art preview includes an entrance pad as decoration/proposed checkpoint. Functional activation and return timing follow the checkpoint decision.
-- No snakes, active traps, or dangerous boulder puzzles in this first slice. Optional purple gems/chests can be added once reward counts and teaching order are approved; the pasted `0/18` is not a finalized target.
+## 2. What the next prototype must prove
 
-```mermaid
-flowchart BT
-    Entry[Southwest entry and safe pad] --> Dig[First dirt corridor and red 1]
-    Dig --> Hub[Central courtyard]
-    Hub --> West[Short west alcove and red 2]
-    Hub --> East[Short east alcove and red 3]
-    West --> Return[Upper return corridor]
-    East --> Return
-    Return --> Exit[Two-cell north exit: requires 3 reds]
-```
+Create a **finished-looking cropped scene in Blender** with enough polish to judge the intended game art. The existing plain graybox is a geometry/camera test; the next milestone must demonstrate materials, outlines, foliage, lighting and object clarity together.
 
-Review both a whole-map overview and a close crop at the intended phone camera scale. An attractive overview alone does not prove that walls, dirt, or paths read during play.
+The crop is a real subsection of the future level. Its modular objects, material palette, camera angle and lighting recipe must be reusable in the full map. Avoid making a beautiful isolated illustration that cannot be reconstructed from game assets.
 
-## Production stages
+Proposed crop: the southwest entrance leading into the first dig corridor and an opening toward the central courtyard. Show approximately **12–14 cells across and 7–8 cells high**, adjusted by side-by-side reference review. This is a starting range, not a measurement of the supplied image.
 
-| Stage | Work after approval | Reviewable result | Pass condition |
-| --- | --- | --- | --- |
-| 1. Calibration | Duplicate the existing setup into a new draft file, inspect camera, build one floor and one wall test piece, and establish projected cell bounds. | Calibration PNG and a 3×3 assembled tile preview outside `Assets/`. | Square screen cells, no seams, readable front lip, consistent contact point. |
-| 2. Graybox | Build the proposed Courtyard from linked floor/wall instances; mark entry, dirt, three gems, and exit separately. | Editable `.blend`, overview, close crop, and a documented route. | Connected walkable path, no concealed corridor, no accidental isometric rotation. |
-| 3. Art kit | Refine stone, cracks, moss, brown dirt, doorway and closed/open gate, red gem, entrance pad, and torch. Reuse the existing explorer for scale before commissioning new animation. | Individual preview renders and a kit sheet. | Objects remain distinct at 128 px tile size; painterly materials match the reference direction. |
-| 4. Map composition | Replace graybox instances with approved kit pieces, add restrained border vegetation and torches, compose without HUD. | Finished Courtyard overview and phone-scale crop. | Gameplay path remains clearer than decoration; floor variants tile consistently. |
-| 5. Sprite export | Isolate each asset; export preview PNGs with agreed sizes, framing, pivots and names. | PNG set plus asset manifest. | Clean alpha, no clipping, stable scale, no HUD baked into art. |
-| 6. Unity integration | Install approved renders, adapt a reviewed layout through existing builders, and wire only the approved slice. | Playable Courtyard and screenshots from Unity. | Move → dig → collect 3 → unlock → exit works; original scenes remain recoverable. |
-| 7. Larger reference map | Use the same kit to assemble idol hall, upper chamber, hub, vault, and branching corridors. | Multiroom Blender preview and a reviewed gameplay layout. | Room content respects the approved level band; density remains readable on phone. |
+Include:
 
-Initial approval should cover **Stages 1–2: Blender calibration and graybox only**. Review those previews before detailed art and Unity installation. Later approval may cover several stages together; record that scope and do not ask for the same authorization again.
+- A readable explorer standing at the entrance, with a subdued gold pad marker.
+- A short gray-green stone path, wall fronts, an inner corner and a doorway/arch segment.
+- Brown crumbly dirt interrupting the route, plus one red diamond beyond it.
+- Broad chipped edges, a carved stone detail, restrained floor cracks, moss patches and vines.
+- Layered jungle foliage at the edges, a dark exterior, and two decorative warm torches.
+- A clear path through the scene so decoration does not compete with navigation.
 
-## Beginner Blender walkthrough for Stages 1–2
+The crop shows the core palette and materials without adding later-level threats. A face carving may be architectural decoration; a functional boulder, snake or trap still follows the approved teaching order. Optional items can be tested later on a separate asset sheet.
 
-These are future actions after approval; no setup or export command was run to modify the project during this audit.
+## 3. Art direction to match image 3
 
-1. Open `BlenderStudio/DiamondRush_Oblique.blend`. Save a separate draft, proposed `BlenderStudio/Angkor_Courtyard_Draft.blend`, before editing. The existing camera/light setup is reusable.
-2. Keep camera rotation X=45°, Y=0°, Z=0°, orthographic projection, and transparent film for individual sprite renders. Use a separately framed overview camera for the assembled map with the same orientation.
-3. Create collections such as `Kit`, `MapPreview`, `Markers`, and `Lighting`. Separate reusable source pieces from their map instances. Keep pickups and blockers separate from floor geometry.
-4. Add a shallow cube for a floor slab, apply its scale before beveling, and give it gray-green stone color. Start with a small bevel and only broad, readable cracks; tiny detail disappears at sprite size.
-5. Calibrate projection: a physical 1×1 XY floor projects to about 1×0.707 at this camera tilt. For a map-preview grid, test Blender north/south pitch of √2 per logical cell while east/west pitch stays 1. Stretch only ground footprints where needed; do not stretch characters. Compare a 3×3 render against square guides before choosing the final tile export framing.
-6. For a 128×128 render at orthographic scale 2, one projected world unit spans about 64 pixels. Do not assume a one-unit slab automatically fills a 128-pixel tile. Frame/crop seamless floors independently, then check Unity's 128 px/unit sizing. Props may retain transparent margins and the board's existing explicit sizing.
-7. Duplicate the slab as linked instances on the calibrated grid. Add low wall caps and short front lips. Make straight walls, corners, and doorway pieces; the exit arch may be taller than a wall cap and has its own footprint.
-8. Arrange the safe entry, courtyard, branches, and north exit from the route diagram. Use temporary colored markers for dirt and diamonds. A graybox proves layout and visibility before detailed modeling.
-9. Render an overview and a close crop into a draft folder, proposed `BlenderStudio/renders/AngkorCourtyard/`. Check them at phone viewing size. Export no final assets into Unity until that stage is approved.
+| Element | Planned treatment | What we will judge |
+| --- | --- | --- |
+| Stone floors | Irregular-looking slab surfaces inside consistent logical cells; broad cracks, warm gray-green midtones, selective moss | Adjacent cells align, route reads clearly, variation avoids obvious repeated stamps |
+| Walls | Worn block courses, bevels/chips, defined top and short front face, darker joints, occasional carved trim | Richer than the graybox, with clear separation from walkable floor |
+| Jungle | Several leaf shapes and sizes, deep green backing, lighter foreground clusters, restrained vines | Depth around rooms without covering paths or becoming a flat green border |
+| Dirt | Uneven brown earth, pebbles and broken edges; matte material | Clearly diggable and distinct from stone/foliage at phone size |
+| Pickups | Bright red faceted form, concentrated highlights and restrained glow | Visible immediately without washing out surrounding stone |
+| Explorer | Match the reference's illustrated proportions, edge treatment and palette | The existing realistic sprite is a scale reference; it is not automatically accepted as final style |
+| Lighting | Soft warm key, gentle ambient fill, local amber torch accents, dark exterior | Readable shadow detail, consistent direction, no broad plastic-looking highlights |
+| Outlines | Selective dark silhouettes and creases; consistent thickness at viewing size | Clear separation without a uniformly heavy black border around every detail |
 
-Ground-grid projection and sprite sizing are calibration choices to validate, not new gameplay coordinate rules. Unity remains square XY. Keep a written mapping between preview instances and logical cells; top-to-bottom text rows become bottom-origin Unity y coordinates via `height - 1 - row`.
+Build the crop from Blender geometry with authored material variation/painted texture detail and a restrained outline/shading treatment. Rendering at higher resolution alone will not establish the target style. Judge texture, shape, palette and lighting together. Keep torch glow and composited outline treatment reproducible across pieces; preview lighting effects must not become unwanted baked seams in individual sprites.
 
-## First sprint: approved scope would be Blender only
+## 4. Crop size, map extent and live camera are separate
 
-Goal: an editable, readable Courtyard graybox and repeatable projection recipe.
+| Deliverable | Proposed size/framing | Purpose |
+| --- | --- | --- |
+| Cropped art prototype | 1920×1080 master and 1280×720 viewing copy, landscape 16:9 | Judge illustrated detail and playable object sizes |
+| Full-map overview | Approximately 2048×1280, near the wide reference's proportions | Show the whole interconnected level in one image |
+| Full-map 16:9 framing check | 1920×1080 overview with planned UI margins | Check the user's desired map presentation in the mobile aspect ratio |
+| Modular runtime exports | Existing import contract initially retained | Prove the approved appearance survives sprite rendering/import |
 
-Dependencies: plan approval; current Blender 5.2.3; source setup and reference images. No package or engine upgrade is needed. Blender background inspection succeeded outside the restricted sandbox after graphics initialization failed inside it.
+Use **about 40×26 logical cells as the initial full-map layout study**, borrowing the existing L2 footprint only as a starting scale. The supplied image does not establish an exact cell count. The earlier 20×14 draft remains a calibration/tutorial exercise; it does not cap the new map size. Adjust the large layout once room count and spacing are visible.
 
-Deliverables: separate draft `.blend`, calibration image, 3×3 tile proof, graybox overview, phone-scale crop, coordinate/asset notes. No game code, scene rebuilding, or final art installation in this sprint.
+Preserve square logical cells, orthographic presentation and zero camera yaw. Reuse the validated ground-projection compensation; do not stretch the finished character or distort tiles to fill an image.
 
-Risks: medium for projection/framing and painterly likeness; low for isolated graybox work. Inspect exported silhouettes and grid pitch before making the full kit. If the user prefers the full multiroom reference as the first graybox, use the same calibration stage and omit live hazards until the appropriate level is agreed.
+Working interpretation: the fourth reference defines full-map extent and overview framing. The existing live gameplay camera follows the player; this planning request does not change it. Before Unity integration, compare a full-map-fit view with the cropped gameplay view and settle whether gameplay should show the whole level or scroll. A full-map view makes individual objects smaller, so both presentations must be reviewed at phone size.
 
-## Approval requested
+## 5. Proposed production sequence
 
-Approve or revise Stages 1–2 and the safe Courtyard starting scope. The checkpoint and economy questions can remain open for this art-only sprint. The approval boundary comes directly from the user's request to review the plan before game changes.
+| Stage | Work | Deliverable and completion condition |
+| --- | --- | --- |
+| A. Crop composition | Reuse calibration, select the entrance/corridor subsection, fix camera and occupied cells, place only representative objects | A clear crop composition and reusable asset list; no additional full-map production yet |
+| B. Polished cropped prototype | Model worn stone and earth; author textures/shading, moss, vines, foliage, arch detail, red gem and torch treatment; align explorer appearance | Editable Blender crop plus clean 1920×1080 render and 1280×720 copy; all principal materials represented |
+| C. Visual review and refinement | Compare the crop with image 3 at matched scale; revise shape language, color, lighting, detail and readability | User-reviewed visual baseline; a few representative sprite-size samples prove detail survives reduction |
+| D. Full-map layout and assembly | Establish the connected-room footprint from image 4, then expand the approved kit without changing the crop's style | Complete editable map, wide overview and close crops from several rooms; no missing playable sections |
+| E. Consistency and route check | Check repeating tiles, wall occlusion, room connections, dirt/diamond access, entrance and exit; compare full-map and 16:9 framing | A coherent complete map with readable routes and a documented path through the objectives |
+| F. Unity handoff | Export approved modular sprites, confirm pivots/framing/sorting, then integrate within separately approved scope | Actual Unity screenshot matches the approved art direction; gameplay and device checks reported separately |
+
+Sequence: **polished crop → review/refine → full map → consistency check → approved game integration**. The crop's acceptance comes before expanding the art across all rooms. No new calibration sprint is needed unless a specific visual mismatch reveals a problem.
+
+## 6. Full-map structure
+
+Use the fourth image's arrangement as a composition guide, with room sizes adapted to the game's actual routes:
+
+1. Southwest entrance and initial dirt path: the approved prototype becomes this section.
+2. Central courtyard/hub: connects the major branches and keeps navigation understandable.
+3. Northwest carved-stone hall: a distinctive architectural landmark leading toward the upper exit.
+4. Upper central chamber: a short branch with the same stone/foliage family.
+5. Eastern alcove or vault-shaped room: visual reward destination; contents remain governed by the PRD.
+6. Southern/eastern connector loop: returns toward the main route and avoids excessive dead-end backtracking.
+
+Working room names do not add a shrine system, water traversal, potions, pressure plates or a new economy. For a Level 1 version, distribute safe digging and the three required red objectives across these spaces; extra rewards, stage naming and total red count beyond the required three need their existing design decisions. Retain visual variation using architecture and foliage rather than inserting hazards to fill rooms.
+
+## 7. Review checklist
+
+Review the crop against image 3 at the same displayed scale:
+
+- Stone has recognizable blockwork, chips and painted variation; floor and walls are distinct.
+- Moss/foliage create the jungle-temple atmosphere while leaving the route visible.
+- Explorer, dirt and the red diamond are immediately distinguishable at 1280×720.
+- Walls show depth without hiding adjacent walkable cells; character feet remain grounded.
+- Highlights, dark edges and shadows form one consistent illustrated style.
+- Decorative effects do not obscure grid boundaries or collectible silhouettes.
+- The clean render and an optional separate UI-spacing overlay both leave usable play space. UI text remains outside the world art; do not copy all reference tutorial prompts at once.
+- A representative floor/wall/gem export retains the accepted appearance at the current sprite sizes; review resolution changes before changing import settings.
+
+Full-map acceptance adds: connected rooms, consistent object scale, no sudden change in rendering style, visible entry/exit landmarks, no obvious gaps between tiles, and overview density comparable to image 4. A high-resolution render is not a claim that mobile performance is validated.
+
+## 8. Files and delivery boundaries
+
+Delivered sources: `BlenderStudio/Angkor_Visual_Prototype.blend` and independent `BlenderStudio/Angkor_Full_Map.blend`. Previews exist in `BlenderStudio/renders/AngkorVisualPrototype/` and `BlenderStudio/renders/AngkorFullMap/`. The [delivery guide](ANGKOR_VISUAL_REVIEW.md) identifies scenes, image sizes, verification and remaining limitations.
+
+Keep the earlier master, graybox, Unity scenes and shipping assets intact. Use reusable collections and linked instances. Keep the HUD in its own overlay and each pickup/blocker as an independent object. A full-map image is a review artifact; game interactions still use separate assets.
+
+Production status: A–B are delivered; C has size samples and internal visual checks but still needs user feedback. D–E have a provisional complete layout/art draft and static route checks. This does not bypass C's visual acceptance criterion. F has not started. The earlier calibration does not need to be repeated.
