@@ -1,0 +1,12 @@
+{
+  "name": "diamond-rush-visual-harness",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "visual": "node scripts/run-visual.mjs",
+    "test": "playwright test --config=playwright.config.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1"
+  }
+}

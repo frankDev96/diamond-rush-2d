@@ -1,9 +1,0 @@
-{
-  "screen": "home",
-  "reference": "docs/prd/home.png",
-  "viewport": { "width": 1024, "height": 571, "device_scale_factor": 1 },
-  "state": { "locale": "en", "profile": "deterministic", "animations": "settled" },
-  "elements": [],
-  "interactions": [],
-  "notes": "Reference dimensions recorded. Measure boxes and interaction outcomes from the approved image and running Unity scene before asserting them."
-}

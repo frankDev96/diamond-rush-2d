@@ -63,6 +63,9 @@ BlenderStudio/renders/style_audit/
 # AI harness output is generated evidence, except the committed schema template.
 /Tools/ai-harness/artifacts/*
 !/Tools/ai-harness/artifacts/mismatches.template.json
+/Tools/ai-harness/node_modules/
+/Tools/ai-harness/playwright-report/
+/Tools/ai-harness/test-results/
 __pycache__/
 *.py[cod]
 

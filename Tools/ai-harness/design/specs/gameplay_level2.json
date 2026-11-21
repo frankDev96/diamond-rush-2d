@@ -1,0 +1,14 @@
+{
+  "id": "gameplay_level2",
+  "screen": "Angkor Gameplay Level 2",
+  "scene": "Assets/Scenes/GameplayLevel2.unity",
+  "androidPackageId": "com.playstackinteractive.diamondrush",
+  "reference": "docs/prd/gameplay-angkor-level2.png",
+  "viewport": { "width": 1024, "height": 571, "device_scale_factor": 1 },
+  "state": { "level": 2, "locale": "en", "seed": 1, "animations": "settled" },
+  "elements": [],
+  "interactions": [],
+  "maxMismatchRatio": 0.03,
+  "pixelThreshold": 24,
+  "notes": "The PRD image is a HUD style reference. Populate measured element bounds and interaction points from the approved reference and running Unity scene. Never invent them."
+}

@@ -1,36 +1,49 @@
-# Diamond Rush AI harness
+# Diamond Rush visual harness
 
-Unity-oriented workflow for inspecting existing screens and gameplay without
-rebuilding authored scenes or changing production behavior. The source package
-was a Godot starter; Godot exports, scene hooks and Playwright tests do not apply
-to this Unity project.
+Builds the real Unity project for WebGL in an isolated temporary project copy,
+serves the build, captures its canvas with Playwright, and runs the screenshot
+comparator. Optional Android smoke testing builds and launches the native APK
+separately through ADB.
 
-## Visual comparison
-
-Use the approved reference images in `docs/prd/` and capture the actual Unity
-screen at the same pixel dimensions. The references are 1024×571. Do not resize
-either image to force a match.
+## Setup
 
 ```sh
-python3 Tools/ai-harness/tools/compare.py \
-  docs/prd/home.png artifacts/home-actual.png artifacts/home
+cd Tools/ai-harness
+npm ci
+npx playwright install chromium
+python3 -m pip install -r requirements.txt
 ```
 
-This writes `-diff.png`, `-overlay.png` and `-metrics.json`. A mismatch score is
-a screening signal; review the images and record concrete mismatch causes.
-Keep reference images immutable. Do not update a baseline to silence a failure.
+Set `UNITY_EDITOR_PATH` if Unity 6000.6.6f1 is not installed at the standard
+macOS Hub path. Do not point it at a different project checkout.
 
-## Evidence and limits
+## Run
 
-- Unity Editor and runtime validation are distinct. A source/layout inspection
-  is not a runtime pass.
-- WebGL/Playwright is not configured. Do not claim browser evidence unless a
-  real Unity WebGL build is run and the platform-specific input/rendering
-  differences are recorded.
-- Android behavior requires a device or emulator run; desktop evidence cannot
-  establish touch, safe-area, resume, or performance behavior.
-- No Unity Test Framework package or test assemblies were present when this
-  harness was integrated. Add tests against existing game systems when that
-  package is deliberately introduced; do not fake gameplay in JavaScript.
+```sh
+npm run visual -- --screen main_menu \
+  --reference "../../docs/screen_images/03 Main Menu : Home.png" \
+  --adb-serial emulator-5554
+```
 
-See `docs/AI_HARNESS.md` for the test contract, scene map, and reporting format.
+The reference path may also be set in a screen spec. A missing reference or
+unknown screen fails before build. The runner copies only `Assets`, `Packages`,
+`ProjectSettings` (including its `ProjectVersion.txt`) into `.utmp/ai-harness`; Unity's
+startup builders therefore cannot rewrite scenes in the working project. The
+WebGL and Android builds use that copy.
+
+Visual artifacts are written to `Tools/ai-harness/artifacts/<screen>/<run>/`:
+actual capture, diff, overlay, metrics, Playwright report, Unity logs, and a
+run report. References are immutable. The default 3% changed-pixel threshold is
+a triage heuristic; visual review is required to sign off.
+
+## Android leg
+
+When `--adb-serial` is supplied, the runner verifies that device, builds a debug
+APK, installs it with `adb install -r`, launches the configured package, and
+saves `android-capture.png`. This is a native smoke check; it is not a
+Playwright capture and is not pixel-scored against the WebGL image. If ADB or
+the emulator is unavailable, the report keeps the Playwright result and marks
+Android as blocked.
+
+See [the project workflow](../../docs/AI_HARNESS.md) and the reusable
+[screen workflow skill](../../.agents/skills/diamond-rush-screen-visual-workflow/SKILL.md).
