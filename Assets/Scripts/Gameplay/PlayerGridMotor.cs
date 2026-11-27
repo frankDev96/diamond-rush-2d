@@ -15,6 +15,8 @@ public class PlayerGridMotor : MonoBehaviour
     [Header("Sprites")]
     [Tooltip("Optional illustrated prototype skin. Uses the existing procedural motion until directional walk sheets are authored.")]
     [SerializeField] Sprite illustratedIdleSprite;
+    [SerializeField] Sprite digDown, digUp, digSide, pushSide;
+    Sprite actionPose;
     [SerializeField] Sprite downSprite;
     [SerializeField] Sprite upSprite;
     [SerializeField] Sprite sideSprite;
@@ -764,6 +766,7 @@ public class PlayerGridMotor : MonoBehaviour
 
     void PushAnimatorState(bool moving, bool digging, bool pushing)
     {
+        actionPose = pushing && facing.x != 0 ? pushSide : digging ? DigPose() : null;
         if (animator == null || animator.runtimeAnimatorController == null)
             return;
 
@@ -819,6 +822,13 @@ public class PlayerGridMotor : MonoBehaviour
         return sideSprite;
     }
 
+    Sprite DigPose()
+    {
+        if (facing == Vector2Int.up) return digUp;
+        if (facing == Vector2Int.down) return digDown;
+        return digSide;
+    }
+
     void Face(Vector2Int direction)
     {
         facing = direction;
@@ -841,6 +851,12 @@ public class PlayerGridMotor : MonoBehaviour
         if (illustratedIdleSprite != null)
         {
             spriteRenderer.sprite = illustratedIdleSprite;
+            return;
+        }
+
+        if (actionPose != null && frame >= 0)
+        {
+            spriteRenderer.sprite = actionPose;
             return;
         }
 

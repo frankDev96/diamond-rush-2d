@@ -2,6 +2,10 @@
 
 Spec sheet for every sprite the Level 1 gameplay scene uses. Product rules live in [`GAME_PRD.md`](GAME_PRD.md); layout metrics live in the mobile-ui skill.
 
+## Western Gate explorer
+
+Level 1 uses a directional courtyard explorer with a brown fedora, cream shirt, olive trousers, boots and backpack. Use four stride frames per facing (front, back and right profile), a directional dig-contact pose and a horizontal push brace. Anchor every pose at the boots. The reference for the HUD and silhouette is the opening shot of the supplied courtyard video.
+
 ## Current production note — 2026-10-30
 
 **Current shipping override:** the user authorized installation of the R02 kit. Fifteen PNGs are now installed in `Assets/Art/Gameplay/Angkor/`, with canonical copies in `ArtSource/Gameplay/AngkorBlenderR02/`. Existing Level 1/2 scenes use them; see [integration report](ANGKOR_UNITY_INTEGRATION.md). The legacy source/history tables below are superseded for these files:

@@ -10,7 +10,7 @@ public static class GameplayLevel1Builder
 {
     const string ScenePath = "Assets/Scenes/GameplayLevel1.unity";
     const string LayoutPref = "DiamondRush.GameplayLevel1LayoutVersion";
-    const int LayoutVersion = 17;
+    const int LayoutVersion = 18;
     const string Home = MenuUiFactory.ArtFolder;
     const string Map = MenuUiFactory.MapArtFolder;
     const string Angkor = GameplayArtImporter.OutputFolder;
@@ -110,7 +110,7 @@ public static class GameplayLevel1Builder
         var session = sessionGo.AddComponent<GameplaySessionController>();
 
         var board = CreateBoard();
-        var player = CreatePlayer(board);
+        var player = CreatePlayer(board, spec.LevelIndex);
         CreateAudio(sessionGo.transform);
 
         var fit = camera.gameObject.AddComponent<GameplayCameraFit>();
@@ -122,8 +122,17 @@ public static class GameplayLevel1Builder
         var canvasGo = MenuUiFactory.CreateCanvas();
         var canvas = canvasGo.transform;
         var exitIndicator = BuildExitIndicator(canvas, fit);
-        var joystick = BuildJoystick(canvasGo.GetComponent<Canvas>());
-        var hud = BuildHud(canvas, spec);
+        var courtyard = spec.LevelIndex == 1;
+        var controls = canvas;
+        if (courtyard)
+        {
+            var safeArea = MenuUiFactory.CreateRect("CourtyardControls", canvas);
+            MenuUiFactory.Stretch(safeArea);
+            safeArea.gameObject.AddComponent<GameplaySafeArea>();
+            controls = safeArea;
+        }
+        var joystick = BuildJoystick(canvasGo.GetComponent<Canvas>(), controls, courtyard);
+        var hud = courtyard ? BuildCourtyardHud(controls, spec) : BuildHud(canvas, spec);
         var tutorial = BuildTutorial(canvas, spec);
         var tutorialSo = new SerializedObject(tutorial);
         MenuUiFactory.SetRef(tutorialSo, "board", board);
@@ -253,7 +262,7 @@ public static class GameplayLevel1Builder
         return board;
     }
 
-    static PlayerGridMotor CreatePlayer(GridBoard board)
+    static PlayerGridMotor CreatePlayer(GridBoard board, int levelIndex)
     {
         var playerGo = new GameObject("Player");
         var visual = new GameObject("Visual");
@@ -289,7 +298,39 @@ public static class GameplayLevel1Builder
         so.FindProperty("walkBobAmplitude").floatValue = 0.07f;
         so.FindProperty("strideSkew").floatValue = 0.024f;
         so.ApplyModifiedPropertiesWithoutUndo();
+        if (levelIndex == 1)
+            BindCourtyardExplorer(motor);
         return motor;
+    }
+
+    internal static void BindCourtyardExplorer(PlayerGridMotor motor)
+    {
+        const string folder = "Assets/Art/Gameplay/CourtyardExplorer/";
+        Sprite Pose(string name)
+        {
+            var path = folder + name + ".png";
+            var sprite = AssetDatabase.LoadAssetAtPath<Sprite>(path);
+            if (sprite == null)
+                throw new FileNotFoundException("Missing courtyard explorer pose", path);
+            return sprite;
+        }
+
+        var so = new SerializedObject(motor);
+        MenuUiFactory.SetRef(so, "illustratedIdleSprite", null);
+        foreach (var facing in new[] { "Down", "Up", "Side" })
+        {
+            var stem = facing.ToLowerInvariant();
+            var walk = new Sprite[4];
+            for (var i = 0; i < walk.Length; i++)
+                walk[i] = Pose(stem + "_" + i);
+            SetSprites(so, "walk" + facing, walk);
+            MenuUiFactory.SetRef(so, "dig" + facing, Pose("dig_" + stem));
+        }
+        MenuUiFactory.SetRef(so, "pushSide", Pose("push_side"));
+        var renderer = (SpriteRenderer)so.FindProperty("spriteRenderer").objectReferenceValue;
+        renderer.sprite = Pose("up_1");
+        renderer.transform.localScale = Vector3.one * 0.78f;
+        so.ApplyModifiedPropertiesWithoutUndo();
     }
 
     static void CreateAudio(Transform parent)
@@ -342,6 +383,49 @@ public static class GameplayLevel1Builder
     }
 
     // ---------- HUD ----------
+
+    static Sprite CourtyardControl(string name) => AssetDatabase.LoadAssetAtPath<Sprite>(
+        "Assets/Art/Gameplay/CourtyardControls/" + name + ".png");
+
+    static GameplayHudController BuildCourtyardHud(Transform controls, GameplayLevelSpec spec)
+    {
+        var root = MenuUiFactory.CreateRect("GameplayHud", controls);
+        MenuUiFactory.Stretch(root);
+        var topRight = Vector2.one;
+        var topCenter = new Vector2(0.5f, 1f);
+        var title = MenuUiFactory.CreateText("WorldLine", root, "World 1: Angkor Wat · Level 1",
+            30, FontStyles.Bold, Color.white, TextAlignmentOptions.Right);
+        MenuUiFactory.Place(title.rectTransform, topRight, topRight, new Vector2(-28, -18), new Vector2(520, 40));
+        var subtitle = MenuUiFactory.CreateText("StageLine", root, "The Courtyard",
+            25, FontStyles.Normal, MenuUiFactory.Title, TextAlignmentOptions.Right);
+        MenuUiFactory.Place(subtitle.rectTransform, topRight, topRight, new Vector2(-28, -56), new Vector2(520, 36));
+        MenuUiFactory.ApplyOutline(title, 0.18f);
+        MenuUiFactory.ApplyOutline(subtitle, 0.18f);
+
+        var chip = Decor("GateDiamonds", root, null);
+        chip.color = new Color(0.07f, 0.09f, 0.06f, 0.64f);
+        MenuUiFactory.Place(chip.rectTransform, topCenter, topCenter, new Vector2(0, -20), new Vector2(208, 64));
+        var ruby = Decor("Ruby", chip.transform, Art("icon_red.png"));
+        ruby.preserveAspect = true;
+        MenuUiFactory.Place(ruby.rectTransform, Center, Center, new Vector2(-51, 0), new Vector2(62, 56));
+        var count = MenuUiFactory.CreateText("Quota", chip.transform, "0/" + spec.RequiredReds,
+            36, FontStyles.Bold, Color.white, TextAlignmentOptions.Center);
+        MenuUiFactory.Place(count.rectTransform, Center, Center, new Vector2(35, 0), new Vector2(108, 58));
+
+        var pause = CreateIconButton(root, "Pause", CourtyardControl("pause"), Vector2.up, new Vector2(24, -20), 84);
+        var bag = CreateIconButton(root, "Inventory", Art("btn_inventory.png"), Vector2.right, new Vector2(-38, 48), 128);
+        bag.image.color = new Color(1, 1, 1, 0.60f);
+
+        var hud = root.gameObject.AddComponent<GameplayHudController>();
+        var so = new SerializedObject(hud);
+        MenuUiFactory.SetRef(so, "requiredChip", chip.rectTransform);
+        MenuUiFactory.SetRef(so, "requiredIcon", ruby.rectTransform);
+        MenuUiFactory.SetRef(so, "requiredRedsLabel", count);
+        MenuUiFactory.SetRef(so, "pauseButton", pause);
+        MenuUiFactory.SetRef(so, "inventoryButton", bag);
+        so.ApplyModifiedPropertiesWithoutUndo();
+        return hud;
+    }
 
     static GameplayHudController BuildHud(Transform canvas, GameplayLevelSpec spec)
     {
@@ -481,9 +565,9 @@ public static class GameplayLevel1Builder
 
     // ---------- Joystick ----------
 
-    static FloatingJoystick BuildJoystick(Canvas canvas)
+    static FloatingJoystick BuildJoystick(Canvas canvas, Transform controls, bool courtyard)
     {
-        var touch = MenuUiFactory.CreateRect("JoystickTouchZone", canvas.transform);
+        var touch = MenuUiFactory.CreateRect("JoystickTouchZone", controls);
         touch.anchorMin = Vector2.zero;
         touch.anchorMax = new Vector2(0.4f, 0.86f);
         touch.offsetMin = Vector2.zero;
@@ -492,21 +576,22 @@ public static class GameplayLevel1Builder
         touchImage.color = new Color(1f, 1f, 1f, 0f);
         touchImage.raycastTarget = true;
 
-        var baseImage = Decor("JoystickBase", canvas.transform, Art("joystick_base.png"));
+        var baseImage = Decor("JoystickBase", controls, courtyard ? CourtyardControl("pad") : Art("joystick_base.png"));
         baseImage.preserveAspect = true;
         MenuUiFactory.Place(baseImage.rectTransform, Vector2.zero, Center, new Vector2(140f, 190f), new Vector2(220f, 220f));
         var group = baseImage.gameObject.AddComponent<CanvasGroup>();
         group.blocksRaycasts = false;
         group.interactable = false;
 
-        var knob = Decor("JoystickKnob", baseImage.transform, Art("joystick_knob.png"));
+        var knob = Decor("JoystickKnob", baseImage.transform, courtyard ? CourtyardControl("thumb") : Art("joystick_knob.png"));
         knob.preserveAspect = true;
         MenuUiFactory.Place(knob.rectTransform, Center, Center, Vector2.zero, new Vector2(104f, 104f));
 
-        var hint = MenuUiFactory.CreateText("JoystickHint", canvas.transform, "DRAG JOYSTICK\nTO MOVE!", 18, FontStyles.Bold, MenuUiFactory.Subtitle, TextAlignmentOptions.Center);
+        var hint = MenuUiFactory.CreateText("JoystickHint", controls, "DRAG JOYSTICK\nTO MOVE!", 18, FontStyles.Bold, MenuUiFactory.Subtitle, TextAlignmentOptions.Center);
         MenuUiFactory.Place(hint.rectTransform, Vector2.zero, Center, new Vector2(140f, 50f), new Vector2(240f, 56f));
         MenuUiFactory.ApplyOutline(hint, 0.2f);
 
+        hint.gameObject.SetActive(!courtyard);
         var joystick = touch.gameObject.AddComponent<FloatingJoystick>();
         var so = new SerializedObject(joystick);
         MenuUiFactory.SetRef(so, "canvas", canvas);
@@ -514,6 +599,7 @@ public static class GameplayLevel1Builder
         MenuUiFactory.SetRef(so, "handle", knob.rectTransform);
         MenuUiFactory.SetRef(so, "visualGroup", group);
         MenuUiFactory.SetRef(so, "hint", hint.gameObject);
+        if (courtyard) so.FindProperty("restAlpha").floatValue = 0.78f;
         so.FindProperty("maxRadius").floatValue = 96f;
         so.ApplyModifiedPropertiesWithoutUndo();
         return joystick;

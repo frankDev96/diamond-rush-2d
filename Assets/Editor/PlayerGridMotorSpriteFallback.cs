@@ -25,6 +25,12 @@ static class PlayerGridMotorSpriteFallback
     static void ApplyIfMissing(PlayerGridMotor motor)
     {
         var so = new SerializedObject(motor);
+        if (motor.gameObject.scene.name == "GameplayLevel1")
+        {
+            if (NeedsWalkArray(so, "walkDown") || NeedsWalkArray(so, "walkUp") || NeedsWalkArray(so, "walkSide"))
+                GameplayLevel1Builder.BindCourtyardExplorer(motor);
+            return;
+        }
         if (NeedsWalkArray(so, "walkDown"))
             SetWalkArray(so, "walkDown", GameplayArtImporter.LoadFrames("explorer_walk_down"));
         if (NeedsWalkArray(so, "walkUp"))
@@ -37,7 +43,10 @@ static class PlayerGridMotorSpriteFallback
     static bool NeedsWalkArray(SerializedObject so, string property)
     {
         var prop = so.FindProperty(property);
-        return prop == null || prop.arraySize < 4;
+        if (prop == null || prop.arraySize < 4) return true;
+        for (int i = 0; i < 4; i++)
+            if (prop.GetArrayElementAtIndex(i).objectReferenceValue == null) return true;
+        return false;
     }
 
     static void SetWalkArray(SerializedObject so, string property, Sprite[] sprites)

@@ -49,6 +49,11 @@ public static class AngkorArtIntegration
                     }
                     foreach (var motor in root.GetComponentsInChildren<PlayerGridMotor>(true))
                     {
+                        if (scene.name == "GameplayLevel1")
+                        {
+                            GameplayLevel1Builder.BindCourtyardExplorer(motor);
+                            continue;
+                        }
                         var so = new SerializedObject(motor);
                         var idle = RequiredSprite("explorer_illustrated_idle.png");
                         so.FindProperty("illustratedIdleSprite").objectReferenceValue = idle;
