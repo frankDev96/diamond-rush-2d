@@ -10,7 +10,7 @@ public static class GameplayLevel1Builder
 {
     const string ScenePath = "Assets/Scenes/GameplayLevel1.unity";
     const string LayoutPref = "DiamondRush.GameplayLevel1LayoutVersion";
-    const int LayoutVersion = 18;
+    const int LayoutVersion = 19;
     const string Home = MenuUiFactory.ArtFolder;
     const string Map = MenuUiFactory.MapArtFolder;
     const string Angkor = GameplayArtImporter.OutputFolder;
@@ -117,6 +117,11 @@ public static class GameplayLevel1Builder
         var fitSo = new SerializedObject(fit);
         MenuUiFactory.SetRef(fitSo, "board", board);
         MenuUiFactory.SetRef(fitSo, "target", player.transform);
+        if (spec.LevelIndex == 1)
+        {
+            fitSo.FindProperty("visibleColumns").floatValue = 4.5f;
+            fitSo.FindProperty("visibleRows").floatValue = 2.8f;
+        }
         fitSo.ApplyModifiedPropertiesWithoutUndo();
 
         var canvasGo = MenuUiFactory.CreateCanvas();
@@ -404,17 +409,17 @@ public static class GameplayLevel1Builder
 
         var chip = Decor("GateDiamonds", root, null);
         chip.color = new Color(0.07f, 0.09f, 0.06f, 0.64f);
-        MenuUiFactory.Place(chip.rectTransform, topCenter, topCenter, new Vector2(0, -20), new Vector2(208, 64));
+        MenuUiFactory.Place(chip.rectTransform, topCenter, topCenter, new Vector2(-18, -24), new Vector2(264, 78));
         var ruby = Decor("Ruby", chip.transform, Art("icon_red.png"));
         ruby.preserveAspect = true;
-        MenuUiFactory.Place(ruby.rectTransform, Center, Center, new Vector2(-51, 0), new Vector2(62, 56));
+        MenuUiFactory.Place(ruby.rectTransform, Center, Center, new Vector2(-83, 0), new Vector2(82, 68));
         var count = MenuUiFactory.CreateText("Quota", chip.transform, "0/" + spec.RequiredReds,
-            36, FontStyles.Bold, Color.white, TextAlignmentOptions.Center);
+            42, FontStyles.Bold, Color.white, TextAlignmentOptions.Center);
         MenuUiFactory.Place(count.rectTransform, Center, Center, new Vector2(35, 0), new Vector2(108, 58));
 
         var pause = CreateIconButton(root, "Pause", CourtyardControl("pause"), Vector2.up, new Vector2(24, -20), 84);
         var bag = CreateIconButton(root, "Inventory", Art("btn_inventory.png"), Vector2.right, new Vector2(-38, 48), 128);
-        bag.image.color = new Color(1, 1, 1, 0.60f);
+        bag.image.color = new Color(1, 1, 1, 0.38f);
 
         var hud = root.gameObject.AddComponent<GameplayHudController>();
         var so = new SerializedObject(hud);
@@ -578,14 +583,14 @@ public static class GameplayLevel1Builder
 
         var baseImage = Decor("JoystickBase", controls, courtyard ? CourtyardControl("pad") : Art("joystick_base.png"));
         baseImage.preserveAspect = true;
-        MenuUiFactory.Place(baseImage.rectTransform, Vector2.zero, Center, new Vector2(140f, 190f), new Vector2(220f, 220f));
+        MenuUiFactory.Place(baseImage.rectTransform, Vector2.zero, Center, courtyard ? new Vector2(188f, 236f) : new Vector2(140f, 190f), courtyard ? new Vector2(310f, 310f) : new Vector2(220f, 220f));
         var group = baseImage.gameObject.AddComponent<CanvasGroup>();
         group.blocksRaycasts = false;
         group.interactable = false;
 
         var knob = Decor("JoystickKnob", baseImage.transform, courtyard ? CourtyardControl("thumb") : Art("joystick_knob.png"));
         knob.preserveAspect = true;
-        MenuUiFactory.Place(knob.rectTransform, Center, Center, Vector2.zero, new Vector2(104f, 104f));
+        MenuUiFactory.Place(knob.rectTransform, Center, Center, Vector2.zero, courtyard ? new Vector2(134f, 134f) : new Vector2(104f, 104f));
 
         var hint = MenuUiFactory.CreateText("JoystickHint", controls, "DRAG JOYSTICK\nTO MOVE!", 18, FontStyles.Bold, MenuUiFactory.Subtitle, TextAlignmentOptions.Center);
         MenuUiFactory.Place(hint.rectTransform, Vector2.zero, Center, new Vector2(140f, 50f), new Vector2(240f, 56f));
